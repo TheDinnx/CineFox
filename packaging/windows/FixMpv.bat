@@ -14,8 +14,8 @@ if exist "%appDir%tools\mpv\mpv.exe" (
 
 if not defined found (
     echo Could not find mpv.exe under %appDir%tools
-    echo Re-download the iNir Movies zip and extract the whole thing, do not
-    echo copy iNirMovies.exe out of its folder on its own.
+    echo Re-download the CineFox zip and extract the whole thing, do not
+    echo copy CineFox.exe out of its folder on its own.
     pause
     exit /b 1
 )
@@ -51,5 +51,5 @@ if errorlevel 1 (
 )
 
 echo.
-echo mpv is working. You can close this window and open iNir Movies again.
+echo mpv is working. You can close this window and open CineFox again.
 pause

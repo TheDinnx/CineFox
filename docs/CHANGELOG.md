@@ -85,7 +85,7 @@
 - Linux: removed the Arabic comment line from the application menu entries of CineFox and CineFox Admin.
 - Admin on Windows: the program is now called CineFox Admin everywhere. The executable is CineFox Admin.exe, the file properties and the Task Manager name read CineFox Admin, and the settings folder is %APPDATA%\CineFox Admin. Settings saved in the old CineFoxAdmin folder are moved there automatically.
 - Admin: ready-made executables. CineFox Admin.exe for Windows and cinefox-admin for Linux are built on this machine together with the app, and the release step publishes them as a release in the build repository. The Linux archive includes an install script that adds CineFox Admin to the application menu.
-- Admin: buildExe.ps1 now builds a single CineFox Admin.exe in dist\admin, and exported backups are named iNir-Admin-backup.
+- Admin: buildExe.ps1 now builds a single CineFox Admin.exe in dist\admin, and exported backups are named CineFox-Admin-backup.
 - Release: bumped the app and updater to 8.6.1.
 
 ## 8.6.0

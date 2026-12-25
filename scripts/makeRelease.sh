@@ -66,16 +66,16 @@ tar --owner=0 --group=0 -C "$build/stage/linux" -czf "$build/CineFox-linux.tar.g
 
 awk -v header="## $version" '$0 == header { found = 1; next } /^## / { found = 0 } found' docs/CHANGELOG.md > "$build/notes.md"
 if [ ! -s "$build/notes.md" ]; then
-    echo "iNir Movies $version" > "$build/notes.md"
+    echo "CineFox $version" > "$build/notes.md"
 fi
 
 assets=("$build/CineFox-linux.tar.gz" "$build/CineFox-windows.zip" "$build/SHA256SUMS")
 
 if gh release view "$tag" >/dev/null 2>&1; then
     gh release upload "$tag" "${assets[@]}" --clobber
-    gh release edit "$tag" --title "iNir Movies $version" --notes-file "$build/notes.md"
+    gh release edit "$tag" --title "CineFox $version" --notes-file "$build/notes.md"
 else
-    gh release create "$tag" "${assets[@]}" --title "iNir Movies $version" --notes-file "$build/notes.md" --latest
+    gh release create "$tag" "${assets[@]}" --title "CineFox $version" --notes-file "$build/notes.md" --latest
 fi
 
 echo "Release $tag published."

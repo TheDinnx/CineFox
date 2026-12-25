@@ -24,7 +24,7 @@ else
     cat > "$desktop" <<DESKTOP
 [Desktop Entry]
 Type=Application
-Name=iNir Movies
+Name=CineFox
 Comment=Cinemana movies, TV shows and live channels
 Exec=$bin/CineFox
 Icon=io.inirmovies.app
@@ -50,4 +50,4 @@ if command -v pacman >/dev/null 2>&1 && pacman -Qi inir-movies >/dev/null 2>&1; 
     fi
 fi
 
-echo "Installed. Launch iNir Movies from your applications menu or run: CineFox"
+echo "Installed. Launch CineFox from your applications menu or run: CineFox"
