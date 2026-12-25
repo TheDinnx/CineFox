@@ -79,6 +79,15 @@ cd CineFox
 
 CineFox checks for new versions by itself. Open **Settings > Update** to install one.
 
+<details>
+<summary><b>Uninstall</b></summary>
+<br>
+
+- **Windows:** remove **CineFox** from Settings > Apps, or run `Uninstall.bat`.
+- **Linux:** run `./uninstallApp.sh`.
+
+</details>
+
 <br>
 
 <a name="sources"></a>
@@ -138,15 +147,6 @@ Create `mpv-user.conf` in the cache folder with one option per line, such as `vo
 - Windows 10 64-bit or newer, or a 64-bit Linux desktop
 - 4 GB RAM and 500 MB of free disk space
 - An internet connection
-
-</details>
-
-<details>
-<summary><b>Uninstall</b></summary>
-<br>
-
-- **Windows:** remove **CineFox** from Settings > Apps, or run `Uninstall.bat`.
-- **Linux:** run `./uninstallApp.sh`.
 
 </details>
 
