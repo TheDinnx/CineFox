@@ -1,7 +1,13 @@
-# Changelog
+## 8.7.9
+- Fixed broken guide sounds that caused crackling and stutter.
+- Guide sounds are now real WAV files, so the app loads faster and uses less memory.
+- Windows plays guide sounds natively without starting a new player each time.
+- Smoother intro: the app is not drawn behind the video and playback starts after loading settles.
+- Christmas themes now all have falling snow, and they show up correctly in Featured.\n- Player: six new animated themes, animation, amount, layout and seek bar choices, with a live preview.\n- Player: picture effects plus rain, bubbles and confetti animations.
+- Rounded app and admin icons.
+- Songs window: each row now has a track number and play or pause indicator.
 
-## 8.7.8
-- 
+# Changelog
 
 ## 8.7.2
 - Admin: a new channels file or song is published and kept instead of disappearing.
