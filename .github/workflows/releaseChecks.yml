@@ -23,7 +23,7 @@ jobs:
       - name: checkDesktopEntry
         run: |
           sudo apt-get install -y desktop-file-utils
-          desktop-file-validate packaging/linux/io.inirmovies.app.desktop
+          desktop-file-validate packaging/linux/io.cinefox.app.desktop
       - name: checkPowerShellScripts
         shell: pwsh
         run: |

@@ -28,7 +28,7 @@ mkdir -p "$work"
 cd "$work"
 
 cat > PKGBUILD <<'PKG'
-pkgname=inir-movies
+pkgname=cinefox
 pkgver=@PKGVER@
 pkgrel=1
 pkgdesc="Watch Cinemana movies, TV shows and live channels in one fast, simple app (Cinemana on Earthlink, Cinemana X on any Iraqi IP)"
@@ -37,14 +37,16 @@ url="https://github.com/@REPO@"
 license=("custom")
 depends=("mpv" "xcb-util-cursor" "curl" "iproute2" "libpulse")
 options=("!strip" "!debug")
+replaces=("inir-movies")
+conflicts=("inir-movies")
 source=("$pkgname-$pkgver.tar.gz::https://github.com/@REPO@/releases/download/@TAG@/CineFox-linux.tar.gz")
 sha256sums=("@SUM@")
 
 package() {
     cd "$srcdir/CineFox"
     install -Dm755 CineFox "$pkgdir/usr/bin/CineFox"
-    install -Dm644 io.inirmovies.app.desktop "$pkgdir/usr/share/applications/io.inirmovies.app.desktop"
-    install -Dm644 CineFox.svg "$pkgdir/usr/share/icons/hicolor/scalable/apps/io.inirmovies.app.svg"
+    install -Dm644 io.cinefox.app.desktop "$pkgdir/usr/share/applications/io.cinefox.app.desktop"
+    install -Dm644 CineFox.svg "$pkgdir/usr/share/icons/hicolor/scalable/apps/io.cinefox.app.svg"
     install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
 }
 PKG

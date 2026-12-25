@@ -1,4 +1,11 @@
 ## 8.7.9
+
+## 8.8.0
+- Player: new CineFox control bar with gradient theme colors, four layouts and three seek handles.
+- Player: animated and gradient subtitles, correct Arabic punctuation, and subtitles move above the bar.
+- Settings: rebuilt CineFox Player page with a live preview and theme tiles.
+- Music: redesigned window with icon controls and a picture you can set for each song.
+- Updates are checked automatically, and network latency refreshes while its page is open.
 - Fixed broken guide sounds that caused crackling and stutter.
 - Guide sounds are now real WAV files, so the app loads faster and uses less memory.
 - Windows plays guide sounds natively without starting a new player each time.

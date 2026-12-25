@@ -1,13 +1,18 @@
 $ErrorActionPreference = 'Stop'
 
-$target = Join-Path $env:LOCALAPPDATA 'Programs\iNirMovies'
-$shortcutPath = Join-Path $env:APPDATA 'Microsoft\Windows\Start Menu\Programs\iNir Movies.lnk'
-$uninstallKey = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\iNirMovies'
+$target = Join-Path $env:LOCALAPPDATA 'Programs\CineFox'
+$shortcutPath = Join-Path $env:APPDATA 'Microsoft\Windows\Start Menu\Programs\CineFox.lnk'
+$uninstallKey = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\CineFox'
 
-Get-Process -Name 'iNirMovies' -ErrorAction SilentlyContinue | Stop-Process -Force
+Get-Process -Name 'CineFox' -ErrorAction SilentlyContinue | Stop-Process -Force
 
 if (Test-Path $shortcutPath) {
     Remove-Item -Path $shortcutPath -Force
+}
+
+$desktopShortcut = Join-Path ([Environment]::GetFolderPath('Desktop')) 'CineFox.lnk'
+if (Test-Path $desktopShortcut) {
+    Remove-Item -Path $desktopShortcut -Force
 }
 
 if (Test-Path $uninstallKey) {

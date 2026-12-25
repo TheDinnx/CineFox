@@ -1,18 +1,18 @@
 ---
 name: Bug report
-about: Something in the app or the packaging is not working
+about: Something in the app or the installers is not working
 title: ""
 labels: bug
 ---
 
-**Install method**
-Linux (tar.gz install) / Windows (installer) / Windows (portable) - delete the others
-
-**Internet provider**
-Cinemana only works on Earthlink. Please confirm you are on Earthlink.
+**Platform**
+Windows / Linux
 
 **Version**
-e.g. 7.8.5
+Shown in Settings > Update
+
+**Source and internet provider**
+Cinemeta, Cinemana or Cinemana X, and your provider
 
 **What happened**
 
