@@ -1,5 +1,8 @@
 # Changelog
 
+## 8.7.8
+- 
+
 ## 8.7.2
 - Admin: a new channels file or song is published and kept instead of disappearing.
 - Buttons: the shape you pick (Pill, Round or Square) now works with every theme.
