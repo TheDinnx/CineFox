@@ -162,6 +162,6 @@ The application is closed source and ships as a compiled binary in <a href="http
 
 <a href="SECURITY.md">Security</a> · <a href="CONTRIBUTING.md">Contributing</a> · <a href="LICENSE">License</a>
 
-Made by <a href="https://github.com/TheDinnx">TheDinnx</a>
+Developer <a href="https://github.com/TheDinnx">MX</a>
 
 </div>
