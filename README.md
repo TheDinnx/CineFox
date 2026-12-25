@@ -1,47 +1,49 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="CineFox: movies, TV shows, live TV and music for Windows and Linux" width="100%">
+<img src="assets/readme/hero.png" alt="CineFox: watch Cinemana movies, TV shows and live channels in one fast, simple app for Windows and Linux" width="100%">
 
 <br>
 <br>
 
-[![Release](https://img.shields.io/github/v/release/TheDinnx/CineFox?style=flat-square&label=release&labelColor=15120f&color=b9853f)](https://github.com/TheDinnx/CineFox/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/TheDinnx/CineFox/total?style=flat-square&labelColor=15120f&color=b9853f)](https://github.com/TheDinnx/CineFox/releases)
-![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-b9853f?style=flat-square&labelColor=15120f)
-[![License](https://img.shields.io/badge/license-proprietary-b9853f?style=flat-square&labelColor=15120f)](LICENSE)
+<a href="https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-windows.zip"><img src="assets/readme/windows.png" alt="Download for Windows" width="38%"></a>
+&nbsp;&nbsp;
+<a href="https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-linux.tar.gz"><img src="assets/readme/linux.png" alt="Download for Linux" width="38%"></a>
 
 <br>
-
-[![Download for Windows](https://img.shields.io/badge/DOWNLOAD_FOR-WINDOWS-b9853f?style=for-the-badge&labelColor=15120f)](https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-windows.zip)
-&nbsp;
-[![Download for Linux](https://img.shields.io/badge/DOWNLOAD_FOR-LINUX-b9853f?style=for-the-badge&labelColor=15120f)](https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-linux.tar.gz)
-
 <br>
 
-**[Features](#features)** &nbsp;·&nbsp; **[Install](#install)** &nbsp;·&nbsp; **[Sources](#sources)** &nbsp;·&nbsp; **[Shortcuts](#shortcuts)** &nbsp;·&nbsp; **[FAQ](docs/FAQ.md)** &nbsp;·&nbsp; **[Changelog](docs/CHANGELOG.md)**
+<a href="#features"><img src="assets/readme/nav-features.png" alt="Features" width="15%"></a>
+<a href="#install"><img src="assets/readme/nav-install.png" alt="Install" width="15%"></a>
+<a href="#sources"><img src="assets/readme/nav-sources.png" alt="Sources" width="15%"></a>
+<a href="#shortcuts"><img src="assets/readme/nav-shortcuts.png" alt="Shortcuts" width="15%"></a>
+<a href="docs/FAQ.md"><img src="assets/readme/nav-faq.png" alt="FAQ" width="15%"></a>
+<a href="docs/CHANGELOG.md"><img src="assets/readme/nav-changelog.png" alt="Changelog" width="15%"></a>
 
 </div>
 
-## Features
-
-| | |
-|:---|:---|
-| **Library** | Movies, TV shows and live channels from one screen |
-| **CineFox Player** | Custom control bar with 18 color themes, 4 layouts and 3 seek handles |
-| **Subtitles** | Animated, gradient colored, with correct Arabic punctuation |
-| **Theme Studio** | 170+ app themes with animated effects and live preview |
-| **Music** | Your own songs, favorites, sleep timer and a picture for each song |
-| **Skip button** | Skips intros, outros and recaps, labeled in English, Arabic or your own text |
-| **Player effects** | Snow, fireworks, embers, stars, petals, rain and more |
-| **Live channels** | Loads M3U, M3U8, JSON, PLS, XSPF or plain text files |
-| **Languages** | English and Arabic interface, with a built-in guide for new users |
-| **Updates** | Checked automatically and installed from inside the app |
-
-## Install
-
-<details open>
-<summary><b>Windows 10 / 11 (64-bit)</b></summary>
 <br>
+
+<h2 align="center">Features</h2>
+
+<img src="assets/readme/features.png" alt="CineFox Player with 18 color themes, animated subtitles, library, Theme Studio with 170+ themes, music, skip intro and auto update" width="100%">
+
+<details>
+<summary><b>And more</b></summary>
+<br>
+
+- Screen effects in the player: snow, fireworks, embers, stars, petals, rain and more
+- Channels from M3U, M3U8, JSON, PLS, XSPF or plain text files
+- English and Arabic interface
+- Built-in guide for new users
+
+</details>
+
+<br>
+
+<h2 align="center">Install</h2>
+
+
+### Windows 10 / 11 (64-bit)
 
 1. Download [`CineFox-windows.zip`](https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-windows.zip) and extract the whole zip.
 2. Double-click `Install.bat`.
@@ -49,11 +51,8 @@
 
 mpv and a shell are bundled in the `tools` folder. Keep that folder next to `CineFox.exe` if you run it without installing.
 
-</details>
 
-<details>
-<summary><b>Linux (x86_64, X11 or Wayland)</b></summary>
-<br>
+### Linux (x86_64, X11 or Wayland)
 
 Install the requirements for your distribution.
 
@@ -84,25 +83,21 @@ cd CineFox
 ./installApp.sh
 ```
 
-</details>
 
-> [!TIP]
-> CineFox checks for new versions by itself. Open **Settings > Update** to install one.
+CineFox checks for new versions by itself. Open **Settings > Update** to install one.
 
-## Sources
+<br>
 
-Pick the source from the menu next to the search box.
+<h2 align="center">Sources</h2>
 
-| Source | Works on |
-|---|---|
-| **Cinemeta** | Any internet connection |
-| **Cinemana** | Earthlink only |
-| **Cinemana X** | Any Iraqi IP address |
+<img src="assets/readme/sources.png" alt="Cinemana works on Earthlink only. Cinemana X works on any Iraqi IP address. Cinemeta works on any internet connection." width="100%">
 
-> [!NOTE]
-> Cinemana and Cinemana X share the same library. If one does not load, switch to the other. Neither works outside Iraq.
+Pick the source from the menu next to the search box. If Cinemana or Cinemana X does not load, switch to the other. Neither works outside Iraq.
 
-## Shortcuts
+<br>
+
+<h2 align="center">Shortcuts</h2>
+
 
 <details>
 <summary><b>Show player keys</b></summary>
@@ -127,7 +122,6 @@ Pick the source from the menu next to the search box.
 
 </details>
 
-## Advanced
 
 <details>
 <summary><b>Your own mpv options</b></summary>
@@ -159,18 +153,15 @@ Create `mpv-user.conf` in the cache folder with one option per line, such as `vo
 
 </details>
 
-## About
-
-This repository holds the installers, release scripts and documentation. The application is closed source and ships as a compiled binary in [Releases](https://github.com/TheDinnx/CineFox/releases).
-
-[Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [License](LICENSE)
+---
 
 <div align="center">
 
-<br>
+This repository holds the installers, release scripts and documentation.<br>
+The application is closed source and ships as a compiled binary in <a href="https://github.com/TheDinnx/CineFox/releases">Releases</a>.
 
-**If you enjoy CineFox, give it a star**
+<a href="SECURITY.md">Security</a> · <a href="CONTRIBUTING.md">Contributing</a> · <a href="LICENSE">License</a>
 
-Made by [TheDinnx](https://github.com/TheDinnx)
+Made by <a href="https://github.com/TheDinnx">TheDinnx</a>
 
 </div>
