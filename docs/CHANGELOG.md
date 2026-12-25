@@ -1,5 +1,9 @@
 # Changelog
 
+## 8.7.2
+- Admin: a new channels file or song is published and kept instead of disappearing.
+- Buttons: the shape you pick (Pill, Round or Square) now works with every theme.
+
 ## 8.7.1
 - Themes: Retro CRT and Retro CRT Cyan with their own font, split pink and cyan headings, purple glow and falling pixel stars, a new Retro CRT effect, and import of a theme from your own CSS file.
 - Music: the heart, an Only my songs button and a clear button now live inside the search field, with pointers and a highlight.
@@ -16,19 +20,19 @@
 - File window: the parent folder button is visible on light themes.
 - Windows update: no automatic restart even from older versions, and the desktop shortcut is created only once.
 - Themes: Retro CRT and Retro CRT Cyan, a new Retro CRT effect, and import of a theme from your own CSS file.
-- Build: iNirAdmin.exe is tested and built without the old iNir Admin.exe getting in the way.
+- Build: CineFoxAdmin.exe is tested and built without the old CineFox Admin.exe getting in the way.
 
 ## 8.6.7
 - Music: Shuffle, Repeat and Play on start buttons inside the music window, saved between runs.
 - Channels: a live countdown for channel files with a timer, and a clear message when the subscription ends asking you to add your own channels file.
 - Windows: fixed the window disappearing after closing and opening the app.
-- Windows: shortcuts named iNir Admin and iNir Movies on the desktop and in the Start Menu.
+- Windows: shortcuts named CineFox Admin and CineFox on the desktop and in the Start Menu.
 - Admin: fixes for channel file timers.
 - Posters: the IMDb number and the like and close buttons are always visible, on every theme.
 - Release: nested project folders and archives are never uploaded to the build repository.
 - Music: no empty area in the music window when there are no songs, and a headphones icon for music.
 - Windows: the app draws at 100% and UI scale goes from 70% to 150% with its percentage shown.
-- File manager: the Windows file window is used on Windows, including for own songs and in iNir Admin. Linux keeps a file manager made for the app and the admin.
+- File manager: the Windows file window is used on Windows, including for own songs and in CineFox Admin. Linux keeps a file manager made for the app and the admin.
 - Channels: a Type button replaces the tag on the channel pictures.
 - Guide: full step titles, and pointers for the channels, music, library and guide controls steps.
 - Release: bump the app and updater to 8.6.7.
@@ -48,10 +52,10 @@
 - Admin: a new command named Own songs in the Restrictions page lets you allow or block adding own songs for everyone or for one device. Turning off Music still hides everything.
 - Music: when the audio module cannot be loaded, songs now play through mpv, the same player the app uses for video (bundled with the Windows build), with play, pause, seek and volume working as before. The music window shows the real reason on one extra line when neither the audio module nor mpv is available, and the import error is written to wrapper.log.
 - Build: PySide6.QtMultimedia and PySide6.QtNetwork are now listed as hidden imports of the app executable so PyInstaller always bundles them.
-- Startup: opening the app a second time while the first copy is still starting no longer launches another copy. The second launch closes by itself and the running window is brought to the front, restored if it was minimized. iNir Admin behaves the same.
-- Admin on Windows: the executable is now named iNirAdmin.exe, without a space, and the release zip folder is iNirAdmin. The name people see in the shortcut, the window, Task Manager and the file properties is still iNir Admin.
+- Startup: opening the app a second time while the first copy is still starting no longer launches another copy. The second launch closes by itself and the running window is brought to the front, restored if it was minimized. CineFox Admin behaves the same.
+- Admin on Windows: the executable is now named CineFoxAdmin.exe, without a space, and the release zip folder is CineFoxAdmin. The name people see in the shortcut, the window, Task Manager and the file properties is still CineFox Admin.
 - Themes: the remove, favorite and info icons on poster cards and the IMDb rating number beside the IMDb badge were almost invisible on light themes, because they used the theme text color on a dark overlay. They are now always white. The close icon of the zoomed image now picks black or white from the color behind it, and the Applied successfully and Copied messages use white text.
-- Updater (Windows): the app no longer starts itself again after an update. It closes, the new version is installed, and a small message tells you the update is done so you can open iNir Movies yourself from the Start Menu or the desktop. The update window now says so instead of promising an automatic restart. Linux keeps starting the new version by itself.
+- Updater (Windows): the app no longer starts itself again after an update. It closes, the new version is installed, and a small message tells you the update is done so you can open CineFox yourself from the Start Menu or the desktop. The update window now says so instead of promising an automatic restart. Linux keeps starting the new version by itself.
 - Release: bumped the app and updater to 8.6.4.
 
 ## 8.6.3
@@ -72,16 +76,16 @@
 - Tutorial: fixed the tour stopping when taking a screenshot. The tour no longer swallows the Print key and the modifier keys, and it takes the keyboard back when the window becomes active again after the screenshot tool closes.
 - Fixed: removed the QML warnings Binding loop detected for property duration from the firework, meteor and star flash effects. The waiting time is now set when each cycle starts instead of being bound to a value that the same cycle changes.
 - Release: fixed the Linux test that stopped the release with the message that the executable did not write the tutorial sound file. The test was still looking for the old OGG file and now looks for the WAV file, whatever the cache name is.
-- Build: removed the PyInstaller warning QML plugin binary qmlassetdownloaderprivateplugin does not exist from the Linux, Windows and iNir Admin builds. It came from an optional PySide6 module that is not shipped in the wheels and that the app does not use, so the build now keeps it out of the log.
+- Build: removed the PyInstaller warning QML plugin binary qmlassetdownloaderprivateplugin does not exist from the Linux, Windows and CineFox Admin builds. It came from an optional PySide6 module that is not shipped in the wheels and that the app does not use, so the build now keeps it out of the log.
 - Release: bumped the app and updater to 8.6.2.
 
 ## 8.6.1
 - Tutorial: all 23 tutorial sounds are new again, softer and warmer. Every step plays a short plucked-string phrase on a calm pentatonic scale that climbs gently as the tour moves forward, so nothing clashes and nothing sounds sharp. The start, finish and exit sounds are fuller, with a soft pad and a deep low note, and the tip sound is lighter and quieter so it never gets tiring.
 - Tutorial: the sounds are stored under a new cache name, so the new ones replace the old ones automatically the first time they play, and the old files are deleted. The playback volume is a little lower.
-- Linux: removed the Arabic comment line from the application menu entries of iNir Movies and iNir Admin.
-- Admin on Windows: the program is now called iNir Admin everywhere. The executable is iNir Admin.exe, the file properties and the Task Manager name read iNir Admin, and the settings folder is %APPDATA%\iNir Admin. Settings saved in the old iNirAdmin folder are moved there automatically.
-- Admin: ready-made executables. iNir Admin.exe for Windows and inir-admin for Linux are built on this machine together with the app, and the release step publishes them as a release in the build repository. The Linux archive includes an install script that adds iNir Admin to the application menu.
-- Admin: buildExe.ps1 now builds a single iNir Admin.exe in dist\admin, and exported backups are named iNir-Admin-backup.
+- Linux: removed the Arabic comment line from the application menu entries of CineFox and CineFox Admin.
+- Admin on Windows: the program is now called CineFox Admin everywhere. The executable is CineFox Admin.exe, the file properties and the Task Manager name read CineFox Admin, and the settings folder is %APPDATA%\CineFox Admin. Settings saved in the old CineFoxAdmin folder are moved there automatically.
+- Admin: ready-made executables. CineFox Admin.exe for Windows and cinefox-admin for Linux are built on this machine together with the app, and the release step publishes them as a release in the build repository. The Linux archive includes an install script that adds CineFox Admin to the application menu.
+- Admin: buildExe.ps1 now builds a single CineFox Admin.exe in dist\admin, and exported backups are named iNir-Admin-backup.
 - Release: bumped the app and updater to 8.6.1.
 
 ## 8.6.0
@@ -89,8 +93,8 @@
 - Scrolling: on Windows, scrolling past the end of the movie, TV show or search lists, or over a list that fits the screen, no longer moves the cards behind it. The wheel is absorbed by the list under the pointer instead of leaking to the layer underneath.
 - Scrolling: the mouse wheel over the Continue Watching, Watch History, Favorites and Recent Searches rows now scrolls the page up and down instead of sliding the row sideways. Use Shift with the wheel to move a row sideways.
 - Tutorial: replaced all 23 tutorial sounds with new original melodic sounds. Each step has its own short phrase that rises as the tour moves forward, and the start, tip, guide, finish and exit sounds are fuller stereo pieces with a soft pad and bell tones.
-- Linux: the application menu entry is now named iNir Movies instead of iNirMovies, with its icon, categories and keywords, and the same entry is used by the installer and the package.
-- Admin: the icon is the same as the iNir Movies icon on Linux and Windows.
+- Linux: the application menu entry is now named CineFox instead of CineFox, with its icon, categories and keywords, and the same entry is used by the installer and the package.
+- Admin: the icon is the same as the CineFox icon on Linux and Windows.
 - Search: fixed the white vertical bar that appeared inside the search box on Windows when the app opened. The text cursor is now drawn in the theme accent color and only shows once you type or point at the box, and the selection color follows the theme.
 - Pointer: the season buttons (S1, S2, ...) now show the hand cursor and react to the mouse with a light hover effect, and the tutorial text box shows the hand cursor too, so every clickable part of the app now gives feedback.
 - Performance: posters, cast photos, episode pictures, channel logos, provider logos and the blurred cast background are now decoded at the size they are displayed instead of their full size, which cuts memory use and makes scrolling and opening windows smoother, especially on Windows.
@@ -103,8 +107,8 @@
 - Admin commands: the search box has a clear button, and every command card reacts when the pointer is over it.
 - Admin backup: new Backup card in Settings. Export saves the commands, restrictions per device or IP, bans, notices, maintenance, banner, theme, minimum version and admin devices to a JSON file, and Import and replace or Import and merge loads it on any device. Merge keeps what is already there and adds the new entries without duplicates. The file never contains the token or the PIN, and an imported backup is added to the draft so it reaches users when published.
 - Admin on Windows: the panel now runs on Windows. Settings and the encrypted vault are kept in the AppData folder, the vault key uses the Windows machine identifier, command and ID fields use Consolas, and the title bar follows the dark theme.
-- Admin on Windows: added icon.ico with every size from 16 to 256, a run.bat launcher without a console window, install.ps1 that installs PySide6 and adds iNir Admin to the Start menu and desktop with its icon, and buildExe.ps1 that builds iNirAdmin.exe with the icon. scripts/makeAdminIcon.py rebuilds the icon from the SVG.
-- Admin: added a ready-made inir-admin.desktop file with the name, icon, categories and keywords. install.sh and the admin window now build the menu entry from it, so iNir Admin appears in the application menu with its own icon.
+- Admin on Windows: added icon.ico with every size from 16 to 256, a run.bat launcher without a console window, install.ps1 that installs PySide6 and adds CineFox Admin to the Start menu and desktop with its icon, and buildExe.ps1 that builds CineFoxAdmin.exe with the icon. scripts/makeAdminIcon.py rebuilds the icon from the SVG.
+- Admin: added a ready-made cinefox-admin.desktop file with the name, icon, categories and keywords. install.sh and the admin window now build the menu entry from it, so CineFox Admin appears in the application menu with its own icon.
 - Release: bumped the app and updater to 8.6.0.
 
 ## 8.5.4
@@ -120,7 +124,7 @@
 - Cache files are written atomically with a backup, so an interrupted write can no longer leave a damaged file.
 - Admin: buttons, tabs, toggles and chips release keyboard focus when pressed and return to their normal state as soon as the pointer leaves, so text fields and buttons no longer keep the blue focus state.
 - Source: Cinemana is now the default source, and a fresh or empty state opens on Cinemana instead of Cinemeta.
-- Admin: the window now registers its own application id, desktop entry and icon, so the task switcher and the taskbar show the iNir Admin icon instead of the Python icon.
+- Admin: the window now registers its own application id, desktop entry and icon, so the task switcher and the taskbar show the CineFox Admin icon instead of the Python icon.
 - Release: bumped the app and updater to 8.5.4.
 
 ## 8.5.3
@@ -143,7 +147,7 @@
 - Continue Watching: save a local player-readable copy for mpv, track pending progress changes and merge them back into the signed-in account on its next sync.
 - Continue Watching: write player progress atomically, retain unfinished positions and remove completed videos from the list.
 - Home, search and channels: adapt Compact poster columns to the actual grid width so cards remain readable in narrower windows and use wide windows consistently.
-- Admin: remove hover highlights that could remain blue after leaving a control, and show the iNir Admin SVG icon in the QML window title bar and task switcher.
+- Admin: remove hover highlights that could remain blue after leaving a control, and show the CineFox Admin SVG icon in the QML window title bar and task switcher.
 - Release: keep the app and updater version at 8.5.1.
 
 ## 8.5.0
@@ -161,7 +165,7 @@
 
 ## 8.3.0
 - Theme links: the shared theme page now plays the real effect of the theme (all 32 effects are drawn on the page, in the shared colors, intensity and speed) instead of the same falling dots every time. Links made by older versions still show the right effect, because the page now looks up the effect of the theme itself when the link was saved with Auto.
-- Theme links: the Open in iNir Movies button now really opens the app. iNir Movies registers itself as the handler of inirmovies:// links on Linux and Windows the first time 8.3.0 starts, and the link opens the full preview in the running app, or starts the app and opens the preview if it was closed. The page also has a Copy link button and a message that explains what to do when nothing opens.
+- Theme links: the Open in CineFox button now really opens the app. CineFox registers itself as the handler of inirmovies:// links on Linux and Windows the first time 8.3.0 starts, and the link opens the full preview in the running app, or starts the app and opens the preview if it was closed. The page also has a Copy link button and a message that explains what to do when nothing opens.
 - Theme links: the Share theme and effect button now saves the effect that is really running, not the word Auto, so what you share is what the other person sees.
 - Cast: the small bar at the bottom is removed. Starting a cast now goes straight to the full screen TV remote, and the cast button in the top bar reopens the remote while a cast is running. Closing the remote keeps the cast playing, and Stop casting is inside the remote.
 - Channels: the channels file you choose is now saved inside the app. If the original file is moved, renamed or deleted, or the app starts without the saved path, the channels still load from the saved copy. Choosing another file replaces the saved copy.
@@ -187,7 +191,7 @@
 - Fixed the log spam QML NumberAnimation setPaused() cannot be used when animation isn't running in the tutorial.
 - Themes: new Share theme and effect button in Settings > Appearance. It creates a link for the theme with its effect, intensity, speed, corners and glow, and Copy link puts it on the clipboard.
 - Themes: a new Open a theme link box and a full preview screen with the live effect, a mini app preview in the shared colors and one tap to apply the theme and its effect.
-- Themes: the web page of a shared link is redesigned with the animated effect, the colors, a mini app preview and an Open in iNir Movies button.
+- Themes: the web page of a shared link is redesigned with the animated effect, the colors, a mini app preview and an Open in CineFox button.
 
 ## 8.2.5
 - Account: signing in with Google now brings your Google name and your Google profile picture. The picture shows in the account card instead of the first letter, and the name replaces the username there. The control server fetches them from Google, so they come back right after every sign in.
@@ -308,7 +312,7 @@
   a layout ignored the icon size. Fixed the settings tabs where some icons
   showed as black dots and others did not show at all, because the icon
   color was not a valid SVG color and closed shapes were filled black
-- First screen redesign: a centered welcome with only iNir Movies as the
+- First screen redesign: a centered welcome with only CineFox as the
   title, a moving light line under it, an animated aurora background,
   Choose your language in English and Arabic on two lines, larger language
   cards and a Continue button right under them
@@ -708,7 +712,7 @@
   new Cyber Grid effect (scanline + falling glyph columns)
 - Snow is calmer and softer: fewer, blurred flakes and far fewer glint
   sparkles instead of the sharp, flat, "electronic" look
-- The network report said "MovieWidget" instead of "iNirMovies"
+- The network report said "MovieWidget" instead of "CineFox"
 - Copy report and Copy IP now show a "Copied" confirmation, and fall
   back to xclip/xsel when wl-copy is not available
 - Fixed the pacman package step failing with a "same file" error on
@@ -761,7 +765,7 @@
   large
 - Fixed links not opening in the browser on Windows
 - The window title bar is now dark and matches the app instead of white
-- Added an application icon to `iNirMovies.exe`
+- Added an application icon to `CineFox.exe`
 - The installer no longer needs winget or a separate mpv install
 
 **Logs**
@@ -780,7 +784,7 @@
 - The app now starts normally even if the saved state cannot be read
 
 **Other**
-- The Developer link now points to the iNirMovies repository
+- The Developer link now points to the CineFox repository
 
 ## 7.8.5
 
@@ -821,13 +825,13 @@
   without performing the skip
 
 **Branding and distribution**
-- Renamed the app to iNir Movies, with a new icon
+- Renamed the app to CineFox, with a new icon
 - Packaged the app as a single compiled executable, with the interface
   compiled into a binary resource bundle and the third-party API key
   obfuscated, rather than shipping plain QML/Python source
 - Added a Windows build alongside the existing Linux build
-- Releases now ship as two files, `iNirMovies-linux.tar.gz` and
-  `iNirMovies-windows.zip`, each with its own install and uninstall
+- Releases now ship as two files, `CineFox-linux.tar.gz` and
+  `CineFox-windows.zip`, each with its own install and uninstall
   scripts, plus a `SHA256SUMS` file
 - Added a Windows installer that installs for the current user, adds a
   Start Menu shortcut, registers an uninstall entry in Settings and

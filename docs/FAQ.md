@@ -69,3 +69,16 @@ Any of M3U, M3U8, M3U_PLUS, JSON, PLS, XSPF or a plain text list with a
 name and a link on each line. The format is detected from the content, so
 the file extension does not matter. Channels with the same name and
 category become one channel with several servers.
+
+**Where are the logs?**
+The app closes itself when the player opens, so the logs are saved to
+files. Windows: `%LOCALAPPDATA%\dinnx\movies\debug.log`. Linux:
+`~/.cache/dinnx/movies/debug.log`. The player's own output is in
+`mpv.stderr`, `mpv.stdout` and `mpv.log` in the same folder. `wrapper.log` holds
+start-up and mpv lookup results, and `diagnostics.log` holds a system report
+with the mouse and touchpad events.
+
+**mpv not found on Windows?**
+Run `FixMpv.bat` next to `CineFox.exe`. It looks for `mpv.exe` under
+the `tools` folder, moves it back into place if it ended up nested one
+folder too deep, and tests that it runs.

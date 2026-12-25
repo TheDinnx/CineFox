@@ -5,9 +5,9 @@ root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 version="$(tr -d '[:space:]' < "$root/VERSION")"
 pkgver="${version//-/.}"
 tag="v$version"
-repo="${PACMAN_REPO:-TheDinnx/iNirMovies}"
+repo="${PACMAN_REPO:-TheDinnx/CineFox}"
 work="$root/build/pacman"
-tarball="$root/build/iNirMovies-linux.tar.gz"
+tarball="$root/build/CineFox-linux.tar.gz"
 
 for tool in makepkg repo-add gh sha256sum; do
     if ! command -v "$tool" >/dev/null 2>&1; then
@@ -37,14 +37,14 @@ url="https://github.com/@REPO@"
 license=("custom")
 depends=("mpv" "xcb-util-cursor" "curl" "iproute2" "libpulse")
 options=("!strip" "!debug")
-source=("$pkgname-$pkgver.tar.gz::https://github.com/@REPO@/releases/download/@TAG@/iNirMovies-linux.tar.gz")
+source=("$pkgname-$pkgver.tar.gz::https://github.com/@REPO@/releases/download/@TAG@/CineFox-linux.tar.gz")
 sha256sums=("@SUM@")
 
 package() {
-    cd "$srcdir/iNirMovies"
-    install -Dm755 iNirMovies "$pkgdir/usr/bin/iNirMovies"
+    cd "$srcdir/CineFox"
+    install -Dm755 CineFox "$pkgdir/usr/bin/CineFox"
     install -Dm644 io.inirmovies.app.desktop "$pkgdir/usr/share/applications/io.inirmovies.app.desktop"
-    install -Dm644 iNirMovies.svg "$pkgdir/usr/share/icons/hicolor/scalable/apps/io.inirmovies.app.svg"
+    install -Dm644 CineFox.svg "$pkgdir/usr/share/icons/hicolor/scalable/apps/io.inirmovies.app.svg"
     install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
 }
 PKG
@@ -53,8 +53,8 @@ sed -i "s#@PKGVER@#$pkgver#; s#@REPO@#$repo#g; s#@TAG@#$tag#; s#@SUM@#$sum#" PKG
 
 makepkg -f --noconfirm
 pkg="$(find . -maxdepth 1 -name '*.pkg.tar.zst' | head -1)"
-rm -f iNirMovies.db iNirMovies.files iNirMovies.db.tar.gz iNirMovies.files.tar.gz
-repo-add iNirMovies.db.tar.gz "$pkg"
+rm -f CineFox.db CineFox.files CineFox.db.tar.gz CineFox.files.tar.gz
+repo-add CineFox.db.tar.gz "$pkg"
 
-gh release upload "$tag" "$pkg" iNirMovies.db.tar.gz iNirMovies.files.tar.gz -R "$repo" --clobber
+gh release upload "$tag" "$pkg" CineFox.db.tar.gz CineFox.files.tar.gz -R "$repo" --clobber
 echo "Pacman package $pkgver-1 published."

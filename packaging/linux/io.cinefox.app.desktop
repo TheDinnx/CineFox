@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=CineFox
+GenericName=Movies and TV
+Comment=Cinemana movies, TV shows and live channels
+Exec=CineFox
+TryExec=CineFox
+Icon=io.cinefox.app
+Terminal=false
+StartupNotify=true
+Categories=AudioVideo;Video;Player;
+Keywords=CineFox;Movies;Cinemana;TV;Series;Channels;

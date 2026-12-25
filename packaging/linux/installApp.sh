@@ -8,25 +8,25 @@ icons="$HOME/.local/share/icons/hicolor/scalable/apps"
 
 mkdir -p "$bin" "$apps" "$icons"
 
-tmp="$bin/.iNirMovies.new.$$"
-cp -f "$here/iNirMovies" "$tmp"
+tmp="$bin/.CineFox.new.$$"
+cp -f "$here/CineFox" "$tmp"
 chmod 755 "$tmp"
-mv -f "$tmp" "$bin/iNirMovies"
+mv -f "$tmp" "$bin/CineFox"
 
-if [ -f "$here/iNirMovies.svg" ]; then
-    cp -f "$here/iNirMovies.svg" "$icons/io.inirmovies.app.svg"
+if [ -f "$here/CineFox.svg" ]; then
+    cp -f "$here/CineFox.svg" "$icons/io.inirmovies.app.svg"
 fi
 
 desktop="$apps/io.inirmovies.app.desktop"
 if [ -f "$here/io.inirmovies.app.desktop" ]; then
-    sed -e "s|^Exec=.*|Exec=$bin/iNirMovies|" -e "s|^TryExec=.*|TryExec=$bin/iNirMovies|" "$here/io.inirmovies.app.desktop" > "$desktop"
+    sed -e "s|^Exec=.*|Exec=$bin/CineFox|" -e "s|^TryExec=.*|TryExec=$bin/CineFox|" "$here/io.inirmovies.app.desktop" > "$desktop"
 else
     cat > "$desktop" <<DESKTOP
 [Desktop Entry]
 Type=Application
 Name=iNir Movies
 Comment=Cinemana movies, TV shows and live channels
-Exec=$bin/iNirMovies
+Exec=$bin/CineFox
 Icon=io.inirmovies.app
 Terminal=false
 Categories=AudioVideo;Video;Player;
@@ -50,4 +50,4 @@ if command -v pacman >/dev/null 2>&1 && pacman -Qi inir-movies >/dev/null 2>&1; 
     fi
 fi
 
-echo "Installed. Launch iNir Movies from your applications menu or run: iNirMovies"
+echo "Installed. Launch iNir Movies from your applications menu or run: CineFox"

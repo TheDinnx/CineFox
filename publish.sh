@@ -3,7 +3,7 @@ set -euo pipefail
 
 cd "$(dirname "${BASH_SOURCE[0]}")"
 
-repo="${1:-TheDinnx/iNirMovies}"
+repo="${1:-TheDinnx/CineFox}"
 branch="main"
 version="$(tr -d '[:space:]' < VERSION)"
 
@@ -40,10 +40,10 @@ else
 fi
 
 touch .gitignore
-for pattern in "dist/*" "!dist/.gitkeep" "build/" "iNirMovies-linux.tar.gz" "iNirMovies-windows.zip" "SHA256SUMS"; do
+for pattern in "dist/*" "!dist/.gitkeep" "build/" "CineFox-linux.tar.gz" "CineFox-windows.zip" "SHA256SUMS"; do
     grep -qxF -- "$pattern" .gitignore || printf '%s\n' "$pattern" >> .gitignore
 done
-git rm -r -q --cached --ignore-unmatch -- dist/iNirMovies dist/iNirMovies.exe dist/tools build >/dev/null 2>&1 || true
+git rm -r -q --cached --ignore-unmatch -- dist/CineFox dist/CineFox.exe dist/tools build >/dev/null 2>&1 || true
 
 commits=(
     ".gitignore|chore(git): ignore build output and release binaries"
@@ -85,7 +85,7 @@ for entry in "${commits[@]}"; do
 done
 
 git add -A
-git reset -q -- dist/iNirMovies dist/iNirMovies.exe dist/tools build >/dev/null 2>&1 || true
+git reset -q -- dist/CineFox dist/CineFox.exe dist/tools build >/dev/null 2>&1 || true
 if ! git diff --cached --quiet; then
     git commit -q -m "chore: sync remaining files"
 fi
