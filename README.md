@@ -28,9 +28,16 @@
 
 <img src="assets/readme/features.png" alt="CineFox Player with 18 color themes, animated subtitles, library, Theme Studio with 170+ themes, music, skip intro and auto update" width="100%">
 
-<img src="assets/readme/effects.svg" alt="Animated player effects: snow, fireworks, embers, stars, petals and rain" width="100%">
+<details>
+<summary><b>And more</b></summary>
+<br>
 
-<img src="assets/readme/extras.png" alt="Channels from M3U, M3U8, JSON, PLS, XSPF or text files, English and Arabic interface, built-in guide" width="100%">
+- Screen effects in the player: snow, fireworks, embers, stars, petals, rain and more
+- Channels from M3U, M3U8, JSON, PLS, XSPF or plain text files
+- English and Arabic interface
+- Built-in guide for new users
+
+</details>
 
 <br>
 
@@ -39,37 +46,55 @@
 <img src="assets/readme/title-install.png" alt="Install" width="100%">
 
 
-<img src="assets/readme/windows-steps.png" alt="Download CineFox-windows.zip and extract it, double-click Install.bat, then open CineFox" width="100%">
+### Windows 10 / 11 (64-bit)
+
+1. Download `CineFox-windows.zip` with the button at the top and extract the whole zip.
+2. Double-click `Install.bat`.
+3. Open **CineFox** from the Start Menu or the desktop.
 
 mpv and a shell are bundled in the `tools` folder. Keep that folder next to `CineFox.exe` if you run it without installing.
 
 
+### Linux (x86_64, X11 or Wayland)
+
+**1.** Install the requirements for your distribution:
+
+<details>
+<summary><b>Arch</b></summary>
 <br>
 
-<img src="assets/readme/linux-arch.png" alt="Arch Linux" width="100%">
-
-```bash
+```sh
 sudo pacman -S mpv xcb-util-cursor curl \
   iproute2 libpulse
 ```
 
-<img src="assets/readme/linux-debian.png" alt="Debian and Ubuntu" width="100%">
+</details>
 
-```bash
+<details>
+<summary><b>Debian and Ubuntu</b></summary>
+<br>
+
+```sh
 sudo apt install mpv libxcb-cursor0 \
   curl iproute2
 ```
 
-<img src="assets/readme/linux-fedora.png" alt="Fedora" width="100%">
+</details>
 
-```bash
+<details>
+<summary><b>Fedora</b></summary>
+<br>
+
+```sh
 sudo dnf install mpv xcb-util-cursor \
   curl iproute
 ```
 
-<img src="assets/readme/linux-any.png" alt="Then install CineFox" width="100%">
+</details>
 
-```bash
+**2.** Download and install CineFox:
+
+```sh
 curl -LO https://github.com/TheDinnx/CineFox\
 /releases/latest/download/CineFox-linux.tar.gz
 tar xzf CineFox-linux.tar.gz
@@ -77,16 +102,8 @@ cd CineFox
 ./installApp.sh
 ```
 
+
 CineFox checks for new versions by itself. Open **Settings > Update** to install one.
-
-<details>
-<summary><b>Uninstall</b></summary>
-<br>
-
-- **Windows:** remove **CineFox** from Settings > Apps, or run `Uninstall.bat`.
-- **Linux:** run `./uninstallApp.sh`.
-
-</details>
 
 <br>
 
@@ -147,6 +164,15 @@ Create `mpv-user.conf` in the cache folder with one option per line, such as `vo
 - Windows 10 64-bit or newer, or a 64-bit Linux desktop
 - 4 GB RAM and 500 MB of free disk space
 - An internet connection
+
+</details>
+
+<details>
+<summary><b>Uninstall</b></summary>
+<br>
+
+- **Windows:** remove **CineFox** from Settings > Apps, or run `Uninstall.bat`.
+- **Linux:** run `./uninstallApp.sh`.
 
 </details>
 
