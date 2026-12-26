@@ -1,18 +1,15 @@
 <div align="center">
-<img src="docs/media/hero.webp" width="100%" alt="hero">
-<a id="features"></a>
-<picture>
-  <source media="(max-width: 600px)" srcset="docs/media/h-features-mobile.svg">
-  <img src="docs/media/h-features.svg" width="100%" alt="h-features">
-</picture>
+<p><img src="docs/media/hero.webp" width="100%" alt="hero"></p>
+<p>
 <picture>
   <source media="(max-width: 600px)" srcset="docs/media/features-mobile.webp">
   <img src="docs/media/features.webp" width="100%" alt="features">
 </picture>
+</p>
 
 <a href="https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-windows.zip"><img src="docs/media/win.svg" width="46%" alt="win"></a> <a href="https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-linux.tar.gz"><img src="docs/media/linux.svg" width="46%" alt="linux"></a>
 
-**[Features](#features) · [Install](#install) · [Sources](#sources) · [Shortcuts](#shortcuts) · [FAQ](#faq) · [Changelog](docs/CHANGELOG.md)**
+**[Install](#install) · [Sources](#sources) · [Shortcuts](#shortcuts) · [FAQ](#faq) · [Changelog](docs/CHANGELOG.md)**
 
 
 </div>
