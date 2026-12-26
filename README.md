@@ -1,5 +1,5 @@
 <div align="center">
-<p><img src="docs/media/hero.webp" width="100%" alt="hero"></p>
+<p><img src="docs/media/hero.webp?v=2" width="100%" alt="hero"></p>
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="docs/media/features-mobile.webp">
