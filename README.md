@@ -1,14 +1,10 @@
 <div align="center">
-
 <img src="docs/media/hero.webp" width="100%" alt="hero">
-
 <a id="features"></a>
-
 <picture>
   <source media="(max-width: 600px)" srcset="docs/media/h-features-mobile.svg">
   <img src="docs/media/h-features.svg" width="100%" alt="h-features">
 </picture>
-
 <picture>
   <source media="(max-width: 600px)" srcset="docs/media/features-mobile.webp">
   <img src="docs/media/features.webp" width="100%" alt="features">
