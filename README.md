@@ -1,111 +1,157 @@
 <div align="center">
-<p><img src="docs/media/hero.webp?v=2" width="100%" alt="hero"></p>
-<p>
-<picture>
-  <source media="(max-width: 600px)" srcset="docs/media/features-mobile.webp">
-  <img src="docs/media/features.webp" width="100%" alt="features">
-</picture>
-</p>
 
-<a href="https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-windows.zip"><img src="docs/media/win.svg" width="46%" alt="win"></a> <a href="https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-linux.tar.gz"><img src="docs/media/linux.svg" width="46%" alt="linux"></a>
+<img src="assets/icons/appIcon.svg" alt="CineFox" width="140">
 
-**[Install](#install) · [Sources](#sources) · [Shortcuts](#shortcuts) · [FAQ](#faq) · [Changelog](docs/CHANGELOG.md)**
+# CineFox
 
+**Movies, TV shows, live channels and your own music, in one app for Windows and Linux**
+
+[![Download](assets/badges/download.svg)](https://github.com/TheDinnx/CineFox/releases/latest)
+[![Release](assets/badges/release.svg)](docs/CHANGELOG.md)
+[![Platform](assets/badges/platform.svg)](#requirements)
+[![Network](assets/badges/network.svg)](#sources)
+[![License](assets/badges/license.svg)](LICENSE)
+
+[Download](#install) · [Features](#features) · [Sources](#sources) · [Keys](#player-keys) · [FAQ](docs/FAQ.md) · [Changelog](docs/CHANGELOG.md)
+
+<br>
+
+<img src="assets/screenshots/playerBar.jpg" alt="CineFox Player control bar with glowing gradient subtitles" width="100%">
+
+</div>
+
+<div dir="rtl" align="right">
+
+**سين فوكس** برنامج لمشاهدة الأفلام والمسلسلات والقنوات المباشرة على ويندوز ولينكس. مشغل خاص بثيمات، وترجمة متحركة وملونة، ونافذة أغاني بصور من اختيارك. سينمانا يعمل على إيرثلنك فقط، وسينمانا X على أي إنترنت عراقي.
+
+</div>
+
+## Features
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="assets/icons/features/library.svg" alt=""><br>**Library**<br>Movies, TV shows and live channels from one screen | <img src="assets/icons/features/player.svg" alt=""><br>**CineFox Player**<br>Its own control bar with 18 color themes, 4 layouts and 3 seek handles | <img src="assets/icons/features/subtitles.svg" alt=""><br>**Subtitles**<br>Animated, gradient colored, with correct Arabic punctuation |
+| <img src="assets/icons/features/themes.svg" alt=""><br>**Theme Studio**<br>170+ app themes with animated effects and live preview | <img src="assets/icons/features/music.svg" alt=""><br>**Music**<br>Your own songs, favorites, sleep timer and a picture for each song | <img src="assets/icons/features/update.svg" alt=""><br>**Updates**<br>Checked automatically and installed from inside the app |
+
+Also included:
+
+- Skip button for intros, outros and recaps, in English, Arabic or your own text
+- Screen animations in the player: snow, fireworks, embers, stars, petals, rain and more
+- Channels from M3U, M3U8, JSON, PLS, XSPF or plain text files
+- Built-in guide for first-time users
+- English and Arabic interface
+
+## Screenshots
+
+<div align="center">
+
+<img src="assets/screenshots/playerSettings.jpg" alt="Player settings with live preview and theme tiles" width="66%" valign="top"> <img src="assets/screenshots/music.jpg" alt="Music window with song picture and icon controls" width="30%" valign="top">
 
 </div>
 
 ## Install
 
-### Windows 10 / 11 (64-bit)
+Download from the [latest release](https://github.com/TheDinnx/CineFox/releases/latest):
 
-1. Download [CineFox-windows.zip](https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-windows.zip).
-2. Extract the whole zip to a folder.
-3. Run `Install.bat`. CineFox is added to the Start menu.
+| File | Platform |
+|---|---|
+| `CineFox-windows.zip` | Windows 10 / 11, x86_64 |
+| `CineFox-linux.tar.gz` | Linux, x86_64 |
 
-To remove it, run `Uninstall.bat`.
+### Windows
 
-### Linux (x86_64, X11 or Wayland)
+1. Extract the whole zip.
+2. Double-click `Install.bat`.
+3. Open **CineFox** from the Start Menu or the desktop.
 
-Install the requirements first. On Arch:
+mpv and a shell are bundled in the `tools` folder. Keep that folder next to `CineFox.exe` if you run it without installing.
 
-```bash
-sudo pacman -S --needed mpv xcb-util-cursor curl iproute2 libpulse
+### Linux
+
+Install the requirements for your distribution:
+
+```sh
+sudo pacman -S mpv xcb-util-cursor curl iproute2 libpulse
 ```
 
-On Debian or Ubuntu:
+```sh
+sudo apt install mpv libxcb-cursor0 curl iproute2
+```
 
-```bash
-sudo apt install mpv libxcb-cursor0 curl iproute2 libpulse0
+```sh
+sudo dnf install mpv xcb-util-cursor curl iproute
 ```
 
 Then download and install:
 
-```bash
-mkdir -p CineFox-linux && cd CineFox-linux
+```sh
 curl -LO https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-linux.tar.gz
-tar -xzf CineFox-linux.tar.gz
-bash "$(find . -name installApp.sh | head -1)"
+tar xzf CineFox-linux.tar.gz
+cd CineFox
+./installApp.sh
 ```
 
-The app is installed to `~/.local/bin/CineFox` and appears in your app menu.
+## Update
+
+CineFox checks for new versions by itself. Open **Settings > Update** to install one. You can also download the newest release and run the installer again.
+
+## Uninstall
+
+- **Windows:** remove **CineFox** from Settings > Apps, or run `Uninstall.bat`.
+- **Linux:** run `./uninstallApp.sh`.
 
 ## Sources
 
-| Source | What you get |
-|:--|:--|
-| Cinemana, Cinemana X, Cinemeta | Movies and TV shows |
-| Live channels | TV channels from playlists |
-| Music | Your songs and favorites |
-
-### Where each source works
+Pick the source from the menu next to the search box.
 
 | Source | Works on |
-|:--|:--|
+|---|---|
+| **Cinemeta** | Any internet connection |
 | **Cinemana** | Earthlink only |
 | **Cinemana X** | Any Iraqi IP address |
-| **Cinemeta** | Worldwide |
 
-## Shortcuts
+Cinemana and Cinemana X are the same library. If one does not load, switch to the other. Neither loads from outside Iraq, which is a limit of the service.
+
+## Player keys
 
 | Key | Action |
-|:--|:--|
-| <kbd>◀ / ▶</kbd> | Seek 10s back / forward |
-| <kbd>Shift + ◀ / ▶</kbd> | Seek 5s back / forward |
-| <kbd>Ctrl + ◀ / ▶</kbd> | Seek 30s back / forward |
-| <kbd>▲ / ▼</kbd> | Seek 60s forward / back |
-| <kbd>[ / ]</kbd> | Speed -0.1x / +0.1x |
-| <kbd>{ / }</kbd> | Half speed / double speed |
-| <kbd>Backspace</kbd> | Reset speed to 1.0x |
-| <kbd>Space / Click</kbd> | Play or pause |
-| <kbd>Double-click</kbd> | Toggle fullscreen |
-| <kbd>C / Alt+S</kbd> | Show every subtitle track, pick one with 0-9 |
-| <kbd>S / Enter</kbd> | Skip the detected intro or outro |
-| <kbd>Hold wheel + drag</kbd> | Fast-scroll browsing grids and episode list |
+|---|---|
+| `Space` or click | Play or pause |
+| `◀` `▶` | Seek 10 seconds |
+| `Shift` + `◀` `▶` | Seek 5 seconds |
+| `Ctrl` + `◀` `▶` | Seek 30 seconds |
+| `▲` `▼` | Seek 60 seconds |
+| `[` `]` | Speed down or up |
+| `Backspace` | Normal speed |
+| `F` or double-click | Fullscreen |
+| `M` | Mute |
+| `V` | Show or hide subtitles |
+| `C` or `Alt` + `S` | List subtitle tracks |
+| `S` or `Enter` | Skip intro or outro |
+| `D` | Hide the skip button |
+| `I` | File information |
 
-On the player bar: drag to seek, scroll to change volume, right click to change speed.
+## Your own mpv options
 
-## FAQ
+Create `mpv-user.conf` in the cache folder and put one option per line, such as `volume=60` or `hwdec=no`.
 
-<details><summary><b>The video does not play on Linux</b></summary>
+- Windows: `%LOCALAPPDATA%\dinnx\movies`
+- Linux: `~/.cache/dinnx/movies`
 
-Run the requirements command in the [Install](#install) section again, then restart CineFox.
-</details>
+## Requirements
 
-<details><summary><b>Does CineFox update itself?</b></summary>
+- Windows 10 64-bit or newer, or a 64-bit Linux desktop (X11 or Wayland)
+- 4 GB RAM and 500 MB of free disk space
+- An internet connection
 
-It checks for new versions and installs them from inside the app.
-</details>
+## About this repository
 
-<details><summary><b>How do I change the player look?</b></summary>
+This repository holds the installers, release scripts and documentation. The application is closed source and ships as a compiled binary in [Releases](https://github.com/TheDinnx/CineFox/releases). See [Security](SECURITY.md), [Contributing](CONTRIBUTING.md) and [License](LICENSE).
 
-Open Settings, then the CineFox Player page, and pick a theme, layout and seek handle.
-</details>
+<div align="center">
 
-<details><summary><b>Where are the holiday themes?</b></summary>
+<br>
 
-Open Theme Studio, or press the holiday button on the main screen.
-</details>
+Made by [TheDinnx](https://github.com/TheDinnx)
 
-## License
-
-See [LICENSE](LICENSE). Bugs and ideas go to [Issues](https://github.com/TheDinnx/CineFox/issues).
+</div>

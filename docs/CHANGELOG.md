@@ -1,4 +1,24 @@
-## 8.7.9
+## 9.0.0
+- Player: the settings panel has a new rounded layout, follows right-to-left in Arabic and shows an icon and the current value for each option.
+- Player: the movie or series name sits lower, with the episode details in a lighter style.
+- Christmas: a new background with pine branches, hanging ornaments and warm lights.
+- 2027: redesigned countdown card with larger numerals, a clearer timer and correct Arabic order. Themes are now changed from Settings only.
+
+## 8.9.1
+- Christmas: a painted winter night background with a moon, aurora, snowy hills, cabins and a decorated tree.
+- Christmas: the Christmas theme is now midnight blue instead of green.
+- Christmas: lighter snow on buttons.
+- Player: the tree, the hat and the 2027 tag are removed. Christmas mode now has a winter forest, soft snow, a bauble seek handle and a gold-edged settings panel.
+
+## 8.9.0
+- Player: one new control bar with chapter markers, title, window buttons and centred playback controls. The old layouts, seek handles and player themes are removed.
+- Player: right click opens a settings panel (audio, subtitles, chapters, playlist, speed, colour, bar thickness, button size, video info).
+- Player: sky blue is the default colour. Pick another colour or let the colour follow the video.
+- Player: the fireworks effect is removed completely.
+- Christmas: string lights and snow across the app, snow on buttons, and a Santa hat, tree handle and lights in the player.
+- Themes: every Christmas theme now has a description.
+- Countdown: new 2027 card with a drawn tree and a live timer. Hover to open it, right click to hide it.
+- Skip intro button moved above the control bar.
 
 ## 8.8.1
 - Themes: 8 holiday themes in Theme Studio and a holiday button.
@@ -11,12 +31,15 @@
 - Themes: Christmas, Frozen Night and New Year 2027, plus a countdown.
 - Music: the picture button appears only on hover.
 
-## 8.8.0
+# CineFox 8.8.0
+
 - Player: new CineFox control bar with gradient theme colors, four layouts and three seek handles.
 - Player: animated and gradient subtitles, correct Arabic punctuation, and subtitles move above the bar.
 - Settings: rebuilt CineFox Player page with a live preview and theme tiles.
 - Music: redesigned window with icon controls and a picture you can set for each song.
 - Updates are checked automatically, and network latency refreshes while its page is open.
+
+## 8.7.9
 - Fixed broken guide sounds that caused crackling and stutter.
 - Guide sounds are now real WAV files, so the app loads faster and uses less memory.
 - Windows plays guide sounds natively without starting a new player each time.
@@ -25,51 +48,76 @@
 - Rounded app and admin icons.
 - Songs window: each row now has a track number and play or pause indicator.
 
+# CineFox 8.7.6
+
+- Song covers removed completely. No image, no logo, no music note on song rows.
+- App and window icon use the new CineFox logo.
+- CineFox Player branding and player themes.
+- Update check points to TheDinnx/CineFox.
+
+# CineFox 8.7.5
+
+- Full rebrand from iNir Movies to CineFox across the app, installer, shortcuts and release names.
+- New app icon and window icon.
+- Songs no longer fetch cover images. Song rows show the CineFox logo instead of a music note.
+- CineFox Player branding, player themes, and OSC color options.
+- Premium, Christmas and 2027 themes.
+- Linux and Windows installers use the CineFox name and icon.
+
 # Changelog
 
 ## 8.7.2
-- Admin: a new channels file or song is published and kept instead of disappearing.
-- Buttons: the shape you pick (Pill, Round or Square) now works with every theme.
+- Admin: adding or changing a channels file, or a song, no longer disappears a few seconds later. The panel did not count playlists and songs as changes, so nothing was published and the next refresh from the server brought back the old list. They are counted now, so the change is published and kept.
+- Buttons: the button shape you pick in the settings (Pill, Round or Square) now always wins. Before, a theme with square corners forced square buttons whatever you chose, and some themes limited how round a button could get. A theme only decides the shape until you pick one yourself.
+- Release: bumped the app and updater to 8.7.2.
 
 ## 8.7.1
-- Themes: Retro CRT and Retro CRT Cyan with their own font, split pink and cyan headings, purple glow and falling pixel stars, a new Retro CRT effect, and import of a theme from your own CSS file.
-- Music: the heart, an Only my songs button and a clear button now live inside the search field, with pointers and a highlight.
-- File window: the parent folder button is visible on light themes.
-- Windows update: the desktop shortcut is created only once.
+- Windows update: the desktop shortcut is created only the first time the app is installed. Updates no longer put it back, so deleting it stays deleted. The Start Menu shortcut is still kept up to date.
+- Music: the favorites heart now sits inside the search field, next to a new Only my songs button and a clear button that shows while you type. The field shows an I-beam pointer, the buttons show a hand pointer with a short tip, the field lights up while you type, a click anywhere on it starts typing, and Escape clears the text.
+- File window: the parent folder button was drawn dark and its arrow could not be seen on light themes. It now uses the theme colors.
+- Themes: two new themes, Retro CRT and Retro CRT Cyan, taken from the look of the developer's portfolio. They use a deep purple background, pink or cyan accents, square corners and a neon glow.
+- Effects: a new Retro CRT effect with scanlines, twinkling pixel stars, a slow rolling light band, a short screen tear, dark edges like a tube screen and a quick flicker. It can be chosen for any theme.
+- Themes: Retro CRT and Retro CRT Cyan now bring the whole look of the page and not only the colors. They switch the app font to IBM Plex Mono (the font of that page, shipped inside the app with its license) and switch back to your own font when you change theme. Headings and group labels get the pink and cyan split shadow of the page headings. The background has the deep purple glow at the top and a slow fall of pixel stars like the page sky, and the Retro CRT effect draws the scanlines, rolling band, tear, tube edges and flicker above it.
+- Themes: a font you pick yourself always wins over the font of a theme. Undo and redo in the theme studio bring back the font as well.
+- Themes: you can now make a theme from your own CSS file. Choose Import theme from a CSS file in the theme settings and pick a .css file. The app reads the colors from the variables and rules of the file (background, text and accent), decides if the corners are square, if there is a neon glow and which effect fits (snow, stars, rain, CRT and more, from words like keyframes and class names), then applies everything as your custom theme, including the font of the file when that font is installed or shipped with the app. Nothing else is needed.
+- Release: bumped the app and updater to 8.7.1.
 
 ## 8.7.0
-- Windows: smoother app with Direct3D 11, the high performance graphics card and steadier frames, with every effect kept.
-- Music: your own songs sync to your other devices through your account.
-- Music: the Linux file window no longer overlaps the music window, and the music window has clean rounded corners and a new music icon.
-- Channels: a Type button to switch between All, Admin, My file and My link, a time left button with Arabic words, and no white flashes on glass panels.
-- Admin: a new channels file no longer disappears, and files are deleted only after the change is published.
-- Music: the heart, an Only my songs button and a clear button now live inside the search field, with pointers and a highlight.
-- File window: the parent folder button is visible on light themes.
-- Windows update: no automatic restart even from older versions, and the desktop shortcut is created only once.
-- Themes: Retro CRT and Retro CRT Cyan, a new Retro CRT effect, and import of a theme from your own CSS file.
-- Build: CineFoxAdmin.exe is tested and built without the old CineFox Admin.exe getting in the way.
+- Windows: the app is much smoother. It now draws with Direct3D 11 instead of OpenGL, asks Windows to run CineFox and its mpv player on the high performance graphics card, runs with a higher priority, uses a finer timer so frames are paced evenly, and no longer lets Windows slow it down in the background. No effect was removed or reduced.
+- Music: your own songs now follow your account. A song you add is uploaded to the server in small parts, and on your other devices it is downloaded once and kept in the cache, so it plays everywhere you sign in, not only on the device where you added it. Removing a song removes the uploaded copy too. Each song can be up to 30 MB and each account has about 120 MB of song storage.
+- Music: the file window of the app on Linux no longer opens on top of the music window. The music window closes while you pick a song and comes back when the file window closes.
+- Music: the music window has no square gray corners and no light line at the bottom any more. Its border is drawn on top as one rounded line, and the music icon is now a music note.
+- Glass: panels no longer flash white or empty before the glass effect is ready. They use the theme color until the glass picture exists, and the empty channels card no longer covers the channels that the developer gave you.
+- Channels: your own file, your links and the developer's file now live side by side. The Type button switches between All, Admin, My file and My link, and it shows up as soon as the developer publishes a file for you. A lock from the developer still limits the list to the developer's channels.
+- Channels: the time left now shows as a button next to Type with full Arabic words (for example 6 أيام 23:59:59) instead of short letters, and the channels of the developer are removed only after the server confirms that the time has ended.
+- Admin: adding a channels file no longer disappears from the list. A slow refresh that started before your change could bring back the old list over the new one, and now an older answer is ignored.
+- Admin: a channels file is deleted from the server only after the change that removes it has been published, so a failed or cancelled publish can no longer leave a playlist without its file. Publish waits until uploads finish.
+- Windows update: the app installs the update and closes without starting itself again, then a message tells you to open it from the Start Menu. The installer now waits for the app to close by itself before replacing files instead of killing it at once, and it accepts and ignores the old Launch option that older versions still send, so an update started by an older version can no longer reopen the app.
+- Build: the test of CineFoxAdmin no longer fails with "exited early with code 0" when another copy of CineFox Admin is open, and the old CineFox Admin.exe is removed from dist before building.
+- Release: bumped the app and updater to 8.7.0.
 
 ## 8.6.7
-- Music: Shuffle, Repeat and Play on start buttons inside the music window, saved between runs.
-- Channels: a live countdown for channel files with a timer, and a clear message when the subscription ends asking you to add your own channels file.
-- Windows: fixed the window disappearing after closing and opening the app.
-- Windows: shortcuts named CineFox Admin and CineFox on the desktop and in the Start Menu.
-- Admin: fixes for channel file timers.
-- Posters: the IMDb number and the like and close buttons are always visible, on every theme.
-- Release: nested project folders and archives are never uploaded to the build repository.
-- Music: no empty area in the music window when there are no songs, and a headphones icon for music.
-- Windows: the app draws at 100% and UI scale goes from 70% to 150% with its percentage shown.
-- File manager: the Windows file window is used on Windows, including for own songs and in CineFox Admin. Linux keeps a file manager made for the app and the admin.
-- Channels: a Type button replaces the tag on the channel pictures.
-- Guide: full step titles, and pointers for the channels, music, library and guide controls steps.
-- Release: bump the app and updater to 8.6.7.
+- Music: Shuffle, Repeat (all, one or off) and Play on start buttons now sit inside the music window. The choices are saved. With Play on start on, the music starts by itself each time the app opens.
+- Channels: when the developer gives you a channels file with a timer, the channels page shows a live countdown in days, hours, minutes and seconds. The countdown follows the developer's server time and cannot be changed by moving the clock of your computer. When it reaches zero the channels are removed, a message says your subscription has ended and that you must add your own channels file, and you can pick a file as usual.
+- Admin: saving a channel file without changing its timer no longer restarts a shared timer, deleting a channel file now removes it only after the change was saved, and the timers list updates every second. Extend now counts from the moment of the request when a timer already ended, and Restart brings back a shared timer that ended.
+- Windows: fixed the window disappearing after closing and opening the app. A hidden copy of the app that is still running is now detected and closed, and a window that ends up outside every screen is moved back to the middle of the screen.
+- Windows: CineFox Admin now creates its Start Menu and desktop shortcuts named CineFox Admin for CineFoxAdmin.exe, and Install.bat also creates an CineFox shortcut on the desktop. CineFox.exe now shows CineFox as its name in Task Manager.
+- Posters: the IMDb number, the IMDb badge, the like button and the close button no longer look transparent on some themes. Icon colors are always drawn solid, the IMDb badge color is solid, the rating number is always white on a dark pill in the posters, the series page and the episode list, and a dark like heart is lightened so it stays visible.
+- Release: release.sh now stops with a clear message when a nested project folder with a different version sits inside the build folder, and it never uploads nested CineFox folders, zip files or tar.gz files. This stops an old 8.6.4 copy from being pushed to the build repository.
+- Music: the music window no longer leaves a large empty area when there are no songs. The cover, player controls, search row and list are hidden until a song exists, and only the message stays.
+- Music: the music icon in the music window, the top bar button and the guide is now a headphones icon.
+- Windows: the app now draws at 100% and no longer follows the 125% display scaling of the system. UI scale in Settings now goes from 70% to 150% and shows its percentage.
+- File manager: on Windows, adding your own song now opens the Windows file window like channels, pictures, fonts and downloads. On Linux the app file manager opens for songs too, with an audio filter. CineFox Admin does the same: Windows file window on Windows, and a file manager made for the admin on Linux for the channel file and the backup export and import.
+- Channels: the Admin, My file and My link tag no longer sits on top of the channel pictures. A Type button next to Sort switches between All, Admin, My file and My link, and it is hidden when only one type exists.
+- Guide: the title of a step is no longer cut with three dots and wraps to a second line. The channels step now points at the Type, Delete channels and Play link buttons, the music step points at the music button and opens the music window, and the library and guide controls steps now point at their place too.
+- Release: bumped the app and updater to 8.6.7.
 
 ## 8.6.5
-- Music: new setting Play music when the app opens. It starts the last song you played, or the first song, each time the app opens.
-- Music: songs now play through another installed player when the audio module and mpv are missing, and a song that Qt cannot play is retried with the fallback.
-- Build: the audio module PySide6-Addons is now part of the requirements and is checked before every build.
-- Release: compiled files are no longer committed to the repository and are published only as release assets.
-- Release: bump the app and updater to 8.6.5.
+- Music: a new setting named Play music when the app opens in Settings. When it is on, the app starts the last song you played, or the first song, every time it opens. The choice and the last song are saved.
+- Music: when the audio module cannot be loaded and mpv is missing, songs now play through another installed player (ffplay, vlc, mplayer, mpg123, gst-play, or the Windows media player), and a song that Qt fails to play is retried with the fallback.
+- Build: PySide6-Addons is now listed in requirements.txt next to PySide6-Essentials, and scripts/buildApp.py installs it or stops with a clear message when the audio module is missing, so a build without sound can no longer be produced by mistake.
+- Release: the compiled files in dist (CineFox, CineFox.exe and the tools folder) and the build folder are no longer committed to the repositories. release.sh and both publish.sh scripts add them to .gitignore, remove them from the index if they were tracked, and publish them only as GitHub Release assets.
+- Release: bumped the app and updater to 8.6.5.
 
 ## 8.6.4
 - Admin: cover and channel images in the music list and the add form now show whole and transparent, the way channel logos look in the app. They are no longer cropped to a filled square, and the tinted box shows only while no image is loaded.
@@ -158,39 +206,111 @@
 - Sources: wait for saved preferences before the first dashboard request, and skip the shared Cinemeta Trending cache when Cinemana or Cinemana X is selected.
 - Sources: preserve the legacy Cinemana-enabled preference when older saved source fields disagree, so the selected Cinemana catalog loads instead of Cinemeta.
 - Home layout: relayout movie, TV and search grids after window resizing and state restoration so cards use the final available dimensions.
-- Release: bump the app and updater to 8.5.3.
+- Release: bumped the app and updater to 8.5.3.
 
 ## 8.5.2
-- Playback: prevent mpv startup failures by passing Continue Watching paths and account markers through environment variables instead of percent-encoded `script-opts`.
-- Playback source: honor the currently selected Cinemana/Cinemana X mode at every playback start instead of relying on a potentially stale boolean.
-- Release: bump the app and updater to 8.5.2.
+- Playback: fixed mpv refusing to start because percent-encoded Continue Watching paths were parsed as invalid `script-opts`. Progress paths, markers and account keys now pass through the process environment instead of mpv's comma-delimited option parser.
+- Playback source: use the source selected in the top bar as the authority when starting a movie or episode, preventing a stale source flag from sending Cinemana selections to Cinemeta.
+- Release: bumped the app and updater to 8.5.2.
 
 ## 8.5.1
-- Admin devices: show the hardware model before the Linux distribution, or the model before Windows. Device host names are neither displayed nor sent.
-- Admin devices: refresh previously generated model/distribution labels on check-in without overwriting names manually assigned in Admin.
+- Admin devices: Linux device labels now show the hardware model first, followed by the distribution; Windows labels show the model followed by Windows. Host names are no longer included or sent by the app.
+- Admin devices: existing automatically generated model/distribution labels update on the next check-in, while manually assigned names remain unchanged.
 - Admin pointer: remove button hover highlights and detached hover handlers so neither the cursor nor a blue hover state can stick after leaving a control.
-- Continue Watching: mark new account playback before mpv handoff, poll player saves while the app is open, and sync progress updates immediately.
-- Continue Watching: use unique progress markers and clear only the exact version accepted by the server, retaining newer saves during overlapping syncs.
-- Continue Watching: save a local player-readable copy for mpv, track pending progress changes and merge them back into the signed-in account on its next sync.
-- Continue Watching: write player progress atomically, retain unfinished positions and remove completed videos from the list.
-- Home, search and channels: adapt Compact poster columns to the actual grid width so cards remain readable in narrower windows and use wide windows consistently.
-- Admin: remove hover highlights that could remain blue after leaving a control, and show the CineFox Admin SVG icon in the QML window title bar and task switcher.
+- Continue Watching: newly launched account playback is marked for sync immediately, so the first entry survives the app closing for mpv even when playback ends before the first timed progress save.
+- Continue Watching: poll player progress markers while the app is open, refresh the row as soon as mpv saves, and push updated account data without waiting for another sign-in.
+- Continue Watching: use unique per-save marker values and clear only the exact marker version accepted by the server, preventing newer player progress from being lost during an in-flight sync.
+- Continue Watching: playback progress now works for signed-in accounts too. The app writes a local player-readable copy before launching mpv, mpv saves position changes and completion locally, and pending progress is merged back into the signed-in account on its next sync.
+- Continue Watching: player progress files are updated atomically and carry a pending-sync marker, so interrupted playback can resume while completed titles are still removed from the list.
+- Home, search and channels: compact poster columns now adapt to the actual grid width instead of forcing a fixed column count. Posters stay readable in narrower app windows and use the available space more consistently.
+- Admin buttons: removed hover highlights and detached pointer tracking from controls, avoiding a stale blue state when the pointer leaves.
+- Admin window: set the CineFox Admin SVG as the QML window icon as well as the application icon, correcting the generic Python icon in the title bar and task switcher.
 - Release: keep the app and updater version at 8.5.1.
 
 ## 8.5.0
-- Admin devices: the app now reports the computer's host name to the control server, so the device list shows the real device name instead of "Unnamed device".
-- Admin devices: old device records with no name are filled in on the next check-in. Manually assigned names are preserved and are not overwritten by the computer name.
-- App and server: device names are sent with both control checks and heartbeats, and are safely limited in length before storage.
-- Admin list: records that have not yet sent a device name show their device ID instead of the misleading "Unnamed device" label.
-- Release: raised the app and updater version to 8.5.0 for the matching client and server update.
+- Admin devices: new app check-ins include the computer's host name, so newly registered devices appear by their actual device name instead of "Unnamed device".
+- Admin devices: existing records with an empty name are filled in on the next app check-in. A name set manually in the admin panel is kept and is never replaced by the computer host name.
+- Admin devices: the device list no longer labels records with an empty name as "Unnamed device"; before the app reports its host name, the record's device ID is shown instead.
+- Control server: both regular control requests and heartbeat requests accept and store the device name, including for existing devices whose name was previously blank.
+- App: added a platform host-name value to the device check-in request, capped by the server before it is stored.
+- Release: incremented the app and updater to 8.5.0 for the coordinated client and control-server change.
 
 ## 8.4.7
-- Google sign-in: the account form remains usable while the external browser is open. The sign-in and create-account tabs can still be changed, Google sign-in can be canceled, and closing the browser no longer leaves the app stuck waiting.
-- Google sign-in: canceling closes the pending local OAuth listener; browser-launch failures and timeouts now release the pending state. The Google button icon remains still instead of spinning.
-- Device identity: the app now saves and restores its device ID from local application configuration, so reopening the app keeps the existing device record.
-- Admin: mouse hover feedback clears when the pointer leaves a button, including after a canceled or completed press.
+- Google sign-in: the app no longer locks the sign-in and create-account controls while waiting for the external browser. You can switch between the sign-in and registration tabs or cancel Google sign-in and continue with another method, even if the browser was closed without returning to the app.
+- Google sign-in: added a working cancel action that closes the pending local OAuth listener, reports browser-launch failures, and releases the pending state on timeout or cancellation instead of leaving the form stuck.
+- Google sign-in: the icon beside the Google button stays still; it no longer spins for the full time the external sign-in page is open.
+- Device identity: the app now saves and restores its device ID in the local application configuration, so restarting it keeps the same device identity in the admin panel.
+- Admin: mouse hover feedback now clears correctly when the pointer leaves a button, and canceled or released presses no longer leave stale hover feedback.
+
+## 8.4.6
+- Admin: a known device now updates its existing record when its app version changes, instead of appearing as another install.
+- Admin: dashboard data refreshes automatically across pages, manual refresh buttons are removed, and no-op theme edits no longer publish a new revision.
+- Admin: mouse hover and disabled-button feedback are more consistent.
+- Theme Studio: removed movie names and pale outlines from preview posters, and made their gradients follow the rounded card edges.
+- Sign in: moved CineFox higher and added breathing room before the subtitle.
+- Theme Studio: theme cards no longer grow on hover and spill outside the grid.
+- Theme Studio preview: removed the playback-position bars from poster cards.
+- Restricted media tabs keep the red restriction outline; the ban icon is aligned at the right center of each tab instead of sitting beside its label.
+
+## 8.4.5
+
+- Theme Studio: the live preview is now a full mini version of the app. It has a title bar with the theme name and its colors, the tab bar, help and cast buttons, the source menu, the search bar, Continue Watching with progress bars, Popular Movies with posters and ratings, the Play and My list buttons and a seek bar. Everything follows the chosen theme, effect, corner shape and glow, and the preview adapts to the window width.
+- Section block: when the admin turns off a section such as Movies, the person is now moved to another section right away instead of staying in the blocked one.
+- Updater (Linux): the app now waits until the old window has fully closed before starting the new version, so it no longer reopens still on the old version asking to update again.
+- Theme Studio: new Undo and Redo buttons, so a theme, effect or intensity picked by mistake can be taken back.
+- Maintenance screen: the gear icon is replaced with a wrench.
+
+## 8.4.1
+
+- Online status: the app now sends a small heartbeat every 45 seconds, so a person shows as connected the whole time the app is open and goes offline shortly after closing it. Before, they only showed as connected for about a minute after opening the app. Redeploy the control server for this.
+- Section block: when a section such as Movies is blocked and no section to move to is set, the person is now moved to another section instead of staying in the blocked one. Names like movies, series and channel are understood too.
+
+## 8.3.7
+
+- Guide tour: two new steps. Your account explains signing in, creating an account and syncing your settings, theme and favorites. Share your theme explains getting a link, copying it and previewing a friend's theme link. Both appear in Arabic and English by app language.
+- Release: the GitHub release notes now come from docs/releaseNotes.txt when its first line matches the version being released, and fall back to the changelog otherwise.
+
+## 8.3.6
+
+- Sign in screen: the Sign in to continue line is lifted a little closer to the app name, and both lines are now centered together above the form, so the app name no longer sticks to the left edge.
+
+## 8.3.5
+
+- Theme link page: fixed the effect name (for example Embers) being drawn on top of the poster cards. The preview area now grows to fit its content, so the tabs, the theme name, the effect name and the poster cards each have their own place, and long theme names wrap instead of overflowing.
+- Theme link page: Copy link now has a second way to copy when the browser refuses the first one, so it no longer fails silently.
+- Theme share: Copy link now owns its click completely. The press is taken by the button itself, so it copies the link and never reaches the theme behind the window or closes the window.
+- Buttons: every button now takes the press for itself and only fires when you release inside it, so a button on top of a theme card can no longer also press the card under it.
+- Release: the GitHub release now shows the full notes of the version from the changelog, as a list, instead of only the title.
+- Sign in screen: the Sign in to continue line now sits right under the app name as one group, and there is more space between that group and the Sign in / Create account switch, so the text no longer looks pushed down.
+- Release: the commit message of the publish script and the commit made in the public repository now use the version being released, instead of staying on an old one like 8.3.0.
+
+## 8.3.3
+
+- Theme preview: fixed the light patch at the corners. The preview card has rounded corners, but its colour wash and effect were drawn as a plain rectangle on top, so square corners showed outside the rounded border (a lighter patch on dark themes, white on light ones). Everything inside the preview is now cut to the same rounded shape, and the border is drawn on top of it. This fixes it in both Share your theme and the shared theme preview window, and in sharp corner themes too.
+- Theme share: the colours of the theme are now sent as plain six digit values. Before, a colour with transparency was sent with the transparency first, so the web page could read the wrong colour and show a pale or white card. The web page also reads old links of that kind correctly now (redeploy the control server so the page gets this).
+- Theme preview: a shared link with a broken colour value no longer breaks the preview; it falls back to the theme's own colour.
+
+## 8.3.2
+
+- Theme share: fixed the Copy link button not responding. An invisible layer covering the whole Share your theme window was sitting above its content and swallowing every click, so Copy link, the close button, the paste field and Preview could not be pressed. The layer now sits underneath, and all of them work.
+- Theme share: Copy link now copies through the app's own clipboard first and then through the system tools, and the button briefly changes to Copied with a check mark so you can see it worked. It is dimmed while the link is still being created.
+- Sign in and Create account: the first-run screen has a new switch at the top (Sign in / Create account) with a sliding highlight, a hover highlight on the tab you are pointing at, and a clear red box for errors.
+- Sign in and Create account: Enter in the username field moves to the password, and Enter in the password field submits. The password field has a show/hide eye button. The main button stays dimmed until both fields are filled, and the fields and buttons are locked while the server is answering so nothing is sent twice.
+- Mouse: all text fields now show the text cursor, and the border lights up while the mouse is over them and glows while typing. Every button lights its border and grows slightly under the mouse, and everything returns to normal as soon as the mouse leaves. Disabled buttons are dimmed and show the normal arrow.
+- Settings > Account: the same fields and buttons, with Enter moving from username to password and signing in from the password field.
+
+## 8.3.1
+
+- Theme studio: removed the duplicate Share theme button in the top bar; it now only appears once, next to Done at the bottom.
+- Theme share: Copy link no longer also selects the theme behind the dialog. The button now fully owns its click instead of letting it reach the theme grid underneath.
+- Theme share and theme studio: a stray click on empty space inside the dialog no longer closes it by accident.
+- Buttons and tabs: fixed low-contrast text and icons on themes with a dark accent colour (for example Nothing OS's red), where the label could look almost invisible. Active tabs, primary buttons, the segmented control, the selected pill in episodes and seasons, and a few other spots now pick black or white automatically based on what's actually behind them.
+- Screen and TV playback: closing the source picker now also stops playback that is running on a connected screen or TV, instead of only closing the app's own window. This fixes the close button sometimes not exiting a live channel.
+- Account: the setup wizard now opens with sign in / create account as the first step. Signing in to an account that already has saved settings skips the language and theme steps and applies the saved settings directly; a brand new account still goes through language and theme once.
+- Developer control: a ban can now use mode "redirect" with a lockSection and a toSection, to move a device out of one section (for example Movies) into another (for example TV) instead of showing the full access-suspended screen.
 
 ## 8.3.0
+
 - Theme links: the shared theme page now plays the real effect of the theme (all 32 effects are drawn on the page, in the shared colors, intensity and speed) instead of the same falling dots every time. Links made by older versions still show the right effect, because the page now looks up the effect of the theme itself when the link was saved with Auto.
 - Theme links: the Open in CineFox button now really opens the app. CineFox registers itself as the handler of inirmovies:// links on Linux and Windows the first time 8.3.0 starts, and the link opens the full preview in the running app, or starts the app and opens the preview if it was closed. The page also has a Copy link button and a message that explains what to do when nothing opens.
 - Theme links: the Share theme and effect button now saves the effect that is really running, not the word Auto, so what you share is what the other person sees.
@@ -201,15 +321,18 @@
 - Release: the release commit for the app now carries the notes of the version being released instead of an old fixed message, and any leftover fixed text like bump version to 7.8.6-2 in publish.sh is rewritten to the real version before publishing.
 
 ## 8.2.8
+
 - Cast: the full screen remote no longer shows the poster of a movie you opened earlier. It shows the poster of what is really being cast, the channel logo for channels, or no picture when there is none.
 - Cast: when you cast a live channel the remote shows a LIVE badge and hides the subtitle preview, the seek bar and the jump buttons, because a live channel cannot be jumped, and only play and pause stay.
 
 ## 8.2.7
+
 - Cast: when a TV cannot jump inside a stream with burned-in subtitles (Hisense), the app now fixes it by itself. It switches that TV to a seekable stream, remembers the choice for that TV, and jumps to the position you asked for. After that, back and forward work on that TV every time.
 - Account picture: the picture is now drawn through the canvas image loader and checked before it is saved. A blank or white result is never uploaded; the app redraws it, and shows a message if the picture cannot be read.
 - Log: removed the deprecated Qt.atob call, fixed the palette property that overrode the Rectangle palette, and the release now replaces an invalid Qt style override such as Darkly with Fusion.
 
 ## 8.2.6
+
 - Cast: the Hisense jump problem is fixed on the app side. The seek bar no longer snaps back when the TV answers with its old position, it stays enabled even when the TV does not report the movie length, the position keeps counting when the TV stops reporting it, and every jump is checked and retried up to three times before an explanation is shown.
 - Cast: a new full screen remote opens from the monitor button on the cast bar. It has back 30 s, back 10 s, play and pause, forward 10 s, forward 30 s, a big seek bar, the movie poster as background, and keyboard keys (left, right, space, Escape).
 - Cast: the remote shows a live subtitle preview that uses the player's subtitle size, color, background and fonts.
@@ -221,6 +344,7 @@
 - Themes: the web page of a shared link is redesigned with the animated effect, the colors, a mini app preview and an Open in CineFox button.
 
 ## 8.2.5
+
 - Account: signing in with Google now brings your Google name and your Google profile picture. The picture shows in the account card instead of the first letter, and the name replaces the username there. The control server fetches them from Google, so they come back right after every sign in.
 - Account: you can set your own picture. Settings > General > Account has a Set picture button that opens the file picker for images, crops the picture to a square, shrinks it and saves it on your account on the control server. It follows you to every device. Reset picture goes back to your Google picture, or to the letter when there is none.
 - Account: the name and the picture are loaded again every time the app starts while you are signed in, and cleared when you sign out or delete the account.
@@ -230,6 +354,7 @@
 - This version includes everything from 8.2.2 and 8.2.3, listed below.
 
 ## 8.2.3
+
 - Update: the app now updates itself directly from the downloaded release, with no package manager and no terminal command. The Update now button always works, the broken box that overlapped the Update now, Check again and Release page buttons is gone, and the buttons sit in one clean row.
 - Update: if an older copy was installed through pacman, the first in-app update installs the new copy for your user and removes the old pacman package for you, so only one copy remains.
 - Account: fixed Create account and Sign in failing with Could not reach the server. The password hashing on the control server used more rounds than Cloudflare allows. The error message now also shows the server status code.
@@ -237,6 +362,7 @@
 - Release: releases no longer build a pacman package, and the control server is redeployed automatically whenever its code changes.
 
 ## 8.2.2
+
 - Casting to a TV now guarantees subtitles show up: the first time you connect to a new TV you pick Arabic or English once, and the app burns the subtitle into the picture (needs ffmpeg) so it isn't left up to the TV's own subtitle support.
 - Casting now has a real transport bar: play/pause, a draggable seek bar, and live position while casting to a smart TV or Chromecast.
 - New optional account: create one from Settings → General and your settings, favorites, watch history, continue watching and search history are saved on your account instead of this device. While you are signed in none of them is written to the device, the device ID and device paths stay local, and the first sign in moves what was already saved here to the account.
@@ -246,10 +372,8 @@
 - Theme sharing: share your current theme as a link; opening it previews the theme and applies it with one tap.
 - Fixed the admin dashboard's "Downloads" stat being unclear (it's the lifetime GitHub release download count, now labeled as such) and made the admin panel's navigation buttons give proper press/hover feedback.
 
-## 8.2.1
-- 
-
 ## 8.2.0
+
 - Window: a new Full screen choice in the Window size setting. The app covers
   the whole screen without the title bar and the layout adapts to it. It is
   remembered after a restart. F11 still switches full screen on and off
@@ -283,6 +407,7 @@
   control server before it builds and releases
 
 ## 8.1.8
+
 - Window: the Window size setting now controls the real window of the app,
   the interface is no longer shrunk with a frame around it. Smart maximizes the
   window to fill the screen, Default is a standard centered window and Custom
@@ -306,6 +431,7 @@
   glass on the preview, its tabs, search bar, cards and buttons
 
 ## 8.1.7
+
 - Liquid Glass is now real: a refraction shader bends and splits the
   background near the edges of every panel like Apple's Liquid Glass, over a
   live blurred copy of the app, with a moving specular rim, edge glow and soft
@@ -334,6 +460,7 @@
   qsb --qt6 --glsl "100 es,120,150" --hlsl 50 --msl 12
 
 ## 8.1.6
+
 - Icons: fixed the icons that came out too big and out of place in the
   Theme Studio, the chips, the buttons and the settings headers, because
   a layout ignored the icon size. Fixed the settings tabs where some icons
@@ -403,6 +530,7 @@
   terminal and a layout warning in the Windows settings card
 
 ## 8.1.5
+
 - New Theme Studio. On the first launch the app asks for your language,
   Arabic or English, then opens a full screen studio where you pick the
   theme, the background effect and the button shape, and everything
@@ -433,6 +561,7 @@
 - Small icons on the settings tabs and section titles
 
 ## 8.1.4
+
 - Fixed the settings text boxes staying selected: the custom skip
   button boxes kept their highlighted border after the mouse left and
   stayed that way when it came back. Now the box is released when you
@@ -451,6 +580,7 @@
   the README and FAQ, and the network badge
 
 ## 8.1.2
+
 - New source menu instead of the Cinemana switch: Cinemeta, Cinemana
   and Cinemana X. Cinemana X is the same library on a different
   address, with exactly the same paths, categories, languages and
@@ -531,6 +661,7 @@
   artifact storage
 
 ## 8.0.7
+
 - Fixed the loading screen layout. The grey placeholder cards used to
   be drawn over the whole page, on top of Recent Searches, Watch
   History and Favorites. They now start right under the Popular title,
@@ -567,6 +698,7 @@
   warning if a library goes missing again
 
 ## 8.0.6
+
 - Windows: found the real reason the player never started even though
   mpv.exe was installed and "Fix mpv" reported everything fine. The
   mpv package ships a folder named "mpv" right next to mpv.exe. Inside
@@ -602,6 +734,7 @@
   Node.js 20 deprecation warning on every build
 
 ## 8.0.5
+
 - Found and translated text that stayed in English even with Arabic
   selected: the Movies/TV Shows/Channels/Settings tabs, Search,
   Recent Searches, Watch History, Favorites, Back, Where to watch,
@@ -622,6 +755,7 @@
   being installed on that machine
 
 ## 8.0.4
+
 - Found the real reason "Fix mpv" and the standalone `FixMpv.bat` were
   never there after extracting the Windows zip: the script that
   assembles that zip had a fixed file list and FixMpv.bat was never
@@ -645,6 +779,7 @@
 - Documented minimum system requirements in the README
 
 ## 8.0.3
+
 - Pacman-managed installs now get an "Update now" button in-app
   instead of a yay command to type: it asks for your password through
   a graphical prompt (or opens a terminal if none is available) and
@@ -660,6 +795,7 @@
   tint instead
 
 ## 8.0.2
+
 - The window's own background now always matches the selected theme,
   instead of a fixed dark navy. This was most visible on Cyber Core:
   during loading or a layout change, the mismatched color could show
@@ -673,6 +809,7 @@
   package that did not match its own version number
 
 ## 8.0.1
+
 - The real cause of the endless "update available" loop since 7.8.6-2:
   release.sh had a leftover step that copied an old prebuilt binary
   over the freshly built one before packaging, every single release.
@@ -690,6 +827,7 @@
   effect, and Compact cards
 
 ## 8.0.0
+
 - New: `scripts/setupPublicRepo.sh` sets up the public releases repo in
   one command, so `release.sh` has somewhere to publish to
 - Fixed release.sh always writing "set version to 7.8.6-2" in its own
@@ -705,6 +843,7 @@
   only while one is available, until you open it and see what changed
 
 ## 7.8.6-5
+
 - release.sh now refuses to publish if VERSION and the appVersion baked
   into MovieWidget.qml do not match, force-syncs the public repo's
   VERSION files right before publishing, and checks afterward that the
@@ -725,6 +864,7 @@
   instead of plain soft circles
 
 ## 7.8.6-4
+
 - Fixed the update check thinking a pacman-installed copy was not
   package-managed, which could send it into a loop of downloading and
   installing an update that never replaced the running copy. It is now
@@ -735,6 +875,7 @@
   version baked into the binary can drift apart
 
 ## 7.8.6-3
+
 - Added the Cyber Core theme: sharp corners app-wide, a neon border and a
   new Cyber Grid effect (scanline + falling glyph columns)
 - Snow is calmer and softer: fewer, blurred flakes and far fewer glint
@@ -748,6 +889,7 @@
 ## 7.8.6-2
 
 **Fixes**
+
 - Fixed the player and the tutorial sounds not starting on Linux:
   programs launched by the app, such as mpv and curl, were loading the
   app's bundled libraries instead of the system ones
@@ -757,6 +899,7 @@
 - The About page now says GitHub repository instead of Developer
 
 **Release checks**
+
 - The build now runs the Windows app on a real Windows machine and the
   Linux app on the publishing machine before anything is published, and
   stops if either one fails
@@ -764,6 +907,7 @@
 ## 7.8.6-1
 
 **Fixes**
+
 - Fixed the Linux executable failing to start with an EGL and OpenGL
   error in 7.8.6
 - Fixed pacman only offering an old version: the pacman package and
@@ -773,6 +917,7 @@
   Windows and Linux, with the previous method kept as a fallback
 
 **New**
+
 - Update section in Settings: checks GitHub for a new release, shows a
   notification and a badge on Settings, lists what changed, downloads
   with progress, speed and time left, checks the download against its
@@ -782,6 +927,7 @@
 ## 7.8.6
 
 **Windows**
+
 - Fixed an empty window with no posters or catalog on Windows PCs that
   do not have Git installed: the app now ships its own bash and mpv in
   a `tools` folder and no longer depends on anything installed on the PC
@@ -796,6 +942,7 @@
 - The installer no longer needs winget or a separate mpv install
 
 **Logs**
+
 - The debug log and the mpv output are now stored in the app cache
   folder instead of `/tmp`, so they can be read after the app closes
   itself for the player (Windows: `%LOCALAPPDATA%\dinnx\movies\debug.log`,
@@ -803,6 +950,7 @@
 - Added `wrapper.log` for process launch failures
 
 **Defaults**
+
 - Window size now defaults to Default instead of Smart
 - The theme now defaults to Snowfall with the Snow effect
 - The player profile now defaults to Performance
@@ -811,11 +959,13 @@
 - The app now starts normally even if the saved state cannot be read
 
 **Other**
+
 - The Developer link now points to the CineFox repository
 
 ## 7.8.5
 
 **Tutorial / guide**
+
 - Added a sound effect when the guide opens, when it closes, when going
   back a step, and a distinct sound for each forward step (18 unique
   step sounds plus a finishing fanfare), instead of one repeating sound
@@ -834,6 +984,7 @@
   and a guide-controls / keyboard-shortcuts step
 
 **Window and layout**
+
 - Fixed background particle effects (snow, embers) visibly jumping to a
   new position after a resize or after the window was hidden and shown
   again, by driving their motion from an elapsed-time clock instead of
@@ -848,10 +999,12 @@
   Channels grids for a more compact grid
 
 **Player**
+
 - Added a player shortcut (D) to dismiss the current skip-intro button
   without performing the skip
 
 **Branding and distribution**
+
 - Renamed the app to CineFox, with a new icon
 - Packaged the app as a single compiled executable, with the interface
   compiled into a binary resource bundle and the third-party API key
@@ -868,4 +1021,5 @@
   binary attached to Releases
 
 ## 7.5.1
+
 - Initial packaging

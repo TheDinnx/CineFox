@@ -52,7 +52,7 @@ commits=(
     "assets/icons/appIcon.svg|feat(assets): add application icon"
     "assets/screenshots/.gitkeep|chore(assets): add screenshots directory"
     "dist/.gitkeep|chore(dist): add directory for compiled release binaries"
-    "packaging/linux/io.cinefox.app.desktop|feat(linux): add desktop entry"
+    "packaging/linux/io.inirmovies.app.desktop|feat(linux): add desktop entry"
     "packaging/linux/installApp.sh|feat(linux): add user-level install script"
     "packaging/linux/uninstallApp.sh|feat(linux): add uninstall script"
     "packaging/windows/installApp.ps1|fix(windows): updates install without restarting the app"
@@ -69,7 +69,6 @@ commits=(
     "CONTRIBUTING.md|docs(contributing): describe repository layout and contribution rules"
     "docs/FAQ.md|fix(docs): update Windows playback answer for the bundled mpv"
     "docs/CHANGELOG.md|docs(changelog): add $version release notes"
-    "README.md|docs(readme): describe the bundled Windows tools and fix the install steps"
 )
 
 for entry in "${commits[@]}"; do
