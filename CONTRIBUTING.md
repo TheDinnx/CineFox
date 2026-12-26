@@ -1,18 +1,20 @@
-# Contributing
+# Contributing / المساهمة
 
-This repository holds packaging, installers, release scripts and documentation for CineFox. The application itself is not open source, and requests for its source code are not accepted.
+The app source is not in this repository. It holds the install files, the docs and the releases.
 
-## What belongs here
+<div dir="rtl">
 
-- `packaging/linux`: desktop entry, install and uninstall scripts
-- `packaging/windows`: installer, uninstaller and launchers
-- `scripts`: release build and upload scripts
-- `assets`: icons, badges and screenshots
-- `docs`: changelog and FAQ
+كود التطبيق مو بهذا المستودع. هنا ملفات التثبيت والشرح والإصدارات فقط.
 
-## Pull requests
+</div>
 
-1. Fork the repository and create a branch.
-2. Keep shell scripts clean under `shellcheck`.
-3. Use conventional commits such as `fix(windows): ...`.
-4. Describe what changed and why.
+| Folder | What is inside |
+|:--|:--|
+| `packaging` | Install and uninstall files for Windows and Linux |
+| `docs` | Changelog, FAQ and the report guide |
+| `assets` | Icons and pictures |
+| `.github` | Issue forms and checks |
+
+## Report or suggest / بلّغ أو اقترح
+
+Open [a new report](https://github.com/TheDinnx/CineFox/issues/new/choose) and follow [the guide](docs/REPORTING.md).
