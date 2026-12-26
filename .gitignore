@@ -5,3 +5,5 @@ dist/*
 *.zip
 *.exe
 SHA256SUMS
+CineFox-linux.tar.gz
+CineFox-windows.zip
