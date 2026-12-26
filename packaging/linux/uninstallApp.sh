@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-apps="$HOME/.local/share/applications"
-icons="$HOME/.local/share/icons/hicolor"
+rm -f "$HOME/.local/bin/CineFox"
+rm -f "$HOME/.local/share/applications/io.cinefox.app.desktop"
+rm -f "$HOME/.local/share/applications/io.inirmovies.app.desktop"
+rm -f "$HOME/.local/share/icons/hicolor/scalable/apps/io.cinefox.app.svg"
+rm -f "$HOME/.local/share/icons/hicolor/scalable/apps/io.inirmovies.app.svg"
 
-rm -f "$HOME/.local/bin/CineFox" \
-      "$apps/io.cinefox.app.desktop" \
-      "$apps/cinefox-player.desktop" \
-      "$icons/scalable/apps/io.cinefox.app.svg" \
-      "$icons/256x256/apps/io.cinefox.app.png"
+if command -v update-desktop-database >/dev/null 2>&1; then
+    update-desktop-database "$HOME/.local/share/applications" >/dev/null 2>&1 || true
+fi
 
-update-desktop-database "$apps" >/dev/null 2>&1 || true
-echo "Removed."
+echo "CineFox was removed from this user account."

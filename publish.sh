@@ -52,7 +52,7 @@ commits=(
     "assets/icons/appIcon.svg|feat(assets): add application icon"
     "assets/screenshots/.gitkeep|chore(assets): add screenshots directory"
     "dist/.gitkeep|chore(dist): add directory for compiled release binaries"
-    "packaging/linux/io.inirmovies.app.desktop|feat(linux): add desktop entry"
+    "packaging/linux/io.cinefox.app.desktop|feat(linux): add desktop entry"
     "packaging/linux/installApp.sh|feat(linux): add user-level install script"
     "packaging/linux/uninstallApp.sh|feat(linux): add uninstall script"
     "packaging/windows/installApp.ps1|fix(windows): updates install without restarting the app"

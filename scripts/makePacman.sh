@@ -43,8 +43,8 @@ sha256sums=("@SUM@")
 package() {
     cd "$srcdir/CineFox"
     install -Dm755 CineFox "$pkgdir/usr/bin/CineFox"
-    install -Dm644 io.inirmovies.app.desktop "$pkgdir/usr/share/applications/io.inirmovies.app.desktop"
-    install -Dm644 CineFox.svg "$pkgdir/usr/share/icons/hicolor/scalable/apps/io.inirmovies.app.svg"
+    install -Dm644 io.cinefox.app.desktop "$pkgdir/usr/share/applications/io.cinefox.app.desktop"
+    install -Dm644 CineFox.svg "$pkgdir/usr/share/icons/hicolor/scalable/apps/io.cinefox.app.svg"
     install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
 }
 PKG
