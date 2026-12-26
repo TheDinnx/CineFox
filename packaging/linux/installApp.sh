@@ -8,20 +8,18 @@ icons="$HOME/.local/share/icons/hicolor/scalable/apps"
 
 mkdir -p "$bin" "$apps" "$icons"
 
-rm -f "$apps/io.inirmovies.app.desktop" "$icons/io.inirmovies.app.svg" "$bin/iNirMovies"
-
 tmp="$bin/.CineFox.new.$$"
 cp -f "$here/CineFox" "$tmp"
 chmod 755 "$tmp"
 mv -f "$tmp" "$bin/CineFox"
 
 if [ -f "$here/CineFox.svg" ]; then
-    cp -f "$here/CineFox.svg" "$icons/io.cinefox.app.svg"
+    cp -f "$here/CineFox.svg" "$icons/io.inirmovies.app.svg"
 fi
 
-desktop="$apps/io.cinefox.app.desktop"
-if [ -f "$here/io.cinefox.app.desktop" ]; then
-    sed -e "s|^Exec=.*|Exec=$bin/CineFox|" -e "s|^TryExec=.*|TryExec=$bin/CineFox|" "$here/io.cinefox.app.desktop" > "$desktop"
+desktop="$apps/io.inirmovies.app.desktop"
+if [ -f "$here/io.inirmovies.app.desktop" ]; then
+    sed -e "s|^Exec=.*|Exec=$bin/CineFox|" -e "s|^TryExec=.*|TryExec=$bin/CineFox|" "$here/io.inirmovies.app.desktop" > "$desktop"
 else
     cat > "$desktop" <<DESKTOP
 [Desktop Entry]
@@ -29,7 +27,7 @@ Type=Application
 Name=CineFox
 Comment=Cinemana movies, TV shows and live channels
 Exec=$bin/CineFox
-Icon=io.cinefox.app
+Icon=io.inirmovies.app
 Terminal=false
 Categories=AudioVideo;Video;Player;
 DESKTOP

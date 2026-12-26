@@ -1,5 +1,16 @@
 ## 8.7.9
 
+## 8.8.1
+- Themes: 8 holiday themes in Theme Studio and a holiday button.
+- Player: better live preview.
+- Player: 12 new themes, Island and Cinema layouts.
+- Player: end time and speed display, right click changes speed.
+- Settings: themes are picked from Theme Studio only.
+- Player: fixed dragging the seek bar and the volume number position.
+- Player: heart, star, tree and snowflake seek handles.
+- Themes: Christmas, Frozen Night and New Year 2027, plus a countdown.
+- Music: the picture button appears only on hover.
+
 ## 8.8.0
 - Player: new CineFox control bar with gradient theme colors, four layouts and three seek handles.
 - Player: animated and gradient subtitles, correct Arabic punctuation, and subtitles move above the bar.

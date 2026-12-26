@@ -52,7 +52,7 @@ commits=(
     "assets/icons/appIcon.svg|feat(assets): add application icon"
     "assets/screenshots/.gitkeep|chore(assets): add screenshots directory"
     "dist/.gitkeep|chore(dist): add directory for compiled release binaries"
-    "packaging/linux/io.cinefox.app.desktop|feat(linux): add desktop entry"
+    "packaging/linux/io.inirmovies.app.desktop|feat(linux): add desktop entry"
     "packaging/linux/installApp.sh|feat(linux): add user-level install script"
     "packaging/linux/uninstallApp.sh|feat(linux): add uninstall script"
     "packaging/windows/installApp.ps1|fix(windows): updates install without restarting the app"
@@ -62,14 +62,14 @@ commits=(
     "scripts/makeRelease.sh|feat(release): publish the Linux archive and the Windows zip"
     "publish.sh|chore(release): update commit messages for $version"
     ".github/workflows/releaseChecks.yml|ci: lint shell scripts, desktop entry and PowerShell scripts"
-    ".github/ISSUE_TEMPLATE/bugReport.md|docs(github): update the bug report template"
+    ".github/ISSUE_TEMPLATE/bugReport.md|docs(github): add bug report template with platform and ISP fields"
     ".github/ISSUE_TEMPLATE/featureRequest.md|docs(github): add feature request template"
     ".github/PULL_REQUEST_TEMPLATE.md|docs(github): add pull request template"
     "SECURITY.md|docs(security): add security policy"
     "CONTRIBUTING.md|docs(contributing): describe repository layout and contribution rules"
     "docs/FAQ.md|fix(docs): update Windows playback answer for the bundled mpv"
     "docs/CHANGELOG.md|docs(changelog): add $version release notes"
-    "README.md|docs(readme): update the project page"
+    "README.md|docs(readme): describe the bundled Windows tools and fix the install steps"
 )
 
 for entry in "${commits[@]}"; do
