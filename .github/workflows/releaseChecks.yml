@@ -1,24 +1,39 @@
-name: Release checks
+name: releaseChecks
 on:
   push:
+    paths:
+      - "packaging/**"
+      - "scripts/**"
+      - "publish.sh"
   pull_request:
+    paths:
+      - "packaging/**"
+      - "scripts/**"
+      - "publish.sh"
 jobs:
-  check:
+  lintPackaging:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Shell syntax
-        run: git ls-files '*.sh' | xargs -r -n1 bash -n
-      - name: Desktop entries
+      - name: checkShellScripts
         run: |
           sudo apt-get update
+          sudo apt-get install -y shellcheck
+          shellcheck packaging/linux/installApp.sh packaging/linux/uninstallApp.sh scripts/makeRelease.sh publish.sh
+      - name: checkDesktopEntry
+        run: |
           sudo apt-get install -y desktop-file-utils
-          git ls-files '*.desktop' | xargs -r -n1 desktop-file-validate
-      - name: PowerShell syntax
+          desktop-file-validate packaging/linux/io.cinefox.app.desktop
+      - name: checkPowerShellScripts
         shell: pwsh
         run: |
-          foreach ($file in git ls-files '*.ps1') {
+          $failed = $false
+          foreach ($file in Get-ChildItem packaging/windows -Filter *.ps1) {
             $errors = $null
-            [System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path $file), [ref]$null, [ref]$errors) | Out-Null
-            if ($errors) { $errors; exit 1 }
+            [System.Management.Automation.Language.Parser]::ParseFile($file.FullName, [ref]$null, [ref]$errors) | Out-Null
+            if ($errors.Count -gt 0) {
+              $errors | ForEach-Object { Write-Error $_.Message }
+              $failed = $true
+            }
           }
+          if ($failed) { exit 1 }
