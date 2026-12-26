@@ -19,7 +19,7 @@ if (Test-Path $versionFile) {
     $version = (Get-Content $versionFile -Raw).Trim()
 }
 
-if ($Notify) {
+if ($Notify -or $Launch) {
     Wait-Process -Name 'CineFox' -Timeout 20 -ErrorAction SilentlyContinue
 }
 Get-Process -Name 'CineFox' -ErrorAction SilentlyContinue | Stop-Process -Force
@@ -81,4 +81,8 @@ Write-Host "Installed CineFox $version. Launch it from the Start Menu."
 
 if ($Notify) {
     $null = (New-Object -ComObject WScript.Shell).Popup("CineFox was updated to $version. Open it from the Start Menu or the desktop.", 0, 'CineFox', 64)
+}
+
+if ($Launch) {
+    Start-Process -FilePath (Join-Path $target $exeName) -WorkingDirectory $target
 }

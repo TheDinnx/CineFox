@@ -2,7 +2,9 @@
 - Player: the settings panel has a new rounded layout, follows right-to-left in Arabic and shows an icon and the current value for each option.
 - Player: the movie or series name sits lower, with the episode details in a lighter style.
 - Christmas: a new background with pine branches, hanging ornaments and warm lights.
-- 2027: redesigned countdown card with larger numerals, a clearer timer and correct Arabic order. Themes are now changed from Settings only.
+- 2027: redesigned countdown card with larger numerals, a clearer timer and correct Arabic order. Themes are now changed from Settings only. The ornament swings gently and small lights twinkle around the year.
+- Updates: a new version found when the app opens is installed and the app restarts. This can be turned off in the update settings.
+- Release: go.sh keeps the app version in step and stops with a clear message instead of a 404 error.
 
 ## 8.9.1
 - Christmas: a painted winter night background with a moon, aurora, snowy hills, cabins and a decorated tree.
