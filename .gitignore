@@ -1,7 +1,8 @@
 build/
-dist/*
-!dist/.gitkeep
 *.tar.gz
 *.zip
 *.exe
 SHA256SUMS
+dist/
+CineFox-linux.tar.gz
+CineFox-windows.zip
