@@ -1,0 +1,104 @@
+name: Install or update problem / مشكلة تثبيت أو تحديث
+description: The app does not install, open or update / التطبيق ما يتثبت أو ما يفتح أو ما يتحدث
+title: '[Install] '
+labels:
+- bug
+- install
+body:
+- type: markdown
+  attributes:
+    value: '## Install or update problem
+
+
+      <div dir="rtl">
+
+
+      **مشكلة بالتثبيت أو التحديث**
+
+
+      كل ما تكتب تفاصيل أكثر، نحل المشكلة أسرع. [دليل الإبلاغ وأخذ السجلات](https://github.com/TheDinnx/CineFox/blob/main/docs/REPORTING.md)
+
+
+      </div>
+
+      '
+- type: input
+  id: version
+  attributes:
+    label: Version / الإصدار
+    placeholder: 9.0.0
+    description: Settings > Update / الإعدادات > التحديث
+  validations:
+    required: true
+- type: dropdown
+  id: os
+  attributes:
+    label: System / النظام
+    options:
+    - Windows
+    - Linux
+  validations:
+    required: true
+- type: input
+  id: osversion
+  attributes:
+    label: System version / إصدار النظام
+    placeholder: Windows 11 23H2 / Arch / Ubuntu 24.04
+  validations:
+    required: true
+- type: dropdown
+  id: stage
+  attributes:
+    label: Where does it fail / وين يوگف
+    options:
+    - Download
+    - Install
+    - First open
+    - Update
+    - Uninstall
+  validations:
+    required: true
+- type: dropdown
+  id: internet
+  attributes:
+    label: Internet / الإنترنت
+    options:
+    - Earthlink
+    - Another Iraqi provider
+    - Outside Iraq
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps / الخطوات
+    description: What did you press, one step per line / اكتب كل خطوة بسطر
+    placeholder: "1. \n2. \n3. "
+  validations:
+    required: true
+- type: textarea
+  id: error
+  attributes:
+    label: Error message / رسالة الخطأ
+    description: Copy the whole message / انسخ الرسالة كاملة
+    render: text
+  validations:
+    required: true
+- type: textarea
+  id: logs
+  attributes:
+    label: Logs / السجلات
+    description: 'Drag the log files here. Windows: %LOCALAPPDATA%\dinnx\movies (or C:\Users\Public\dinnx\movies). Linux: ~/.cache/dinnx/movies'
+- type: textarea
+  id: shot
+  attributes:
+    label: Screenshot or video / صورة أو فيديو
+- type: checkboxes
+  id: checks
+  attributes:
+    label: Before sending / قبل الإرسال
+    options:
+    - label: I searched the open issues / دورت بالمشاكل المفتوحة
+      required: true
+    - label: I removed personal details from files and pictures / مسحت معلوماتي الشخصية
+      required: true

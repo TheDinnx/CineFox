@@ -1,0 +1,99 @@
+name: Subtitle problem / مشكلة ترجمة
+description: Missing, late or wrong subtitles / الترجمة ما تطلع أو متأخرة أو غلط
+title: '[Subtitles] '
+labels:
+- bug
+- subtitles
+body:
+- type: markdown
+  attributes:
+    value: '## Subtitle problem
+
+
+      <div dir="rtl">
+
+
+      **مشكلة بالترجمة**
+
+
+      كل ما تكتب تفاصيل أكثر، نحل المشكلة أسرع. [دليل الإبلاغ وأخذ السجلات](https://github.com/TheDinnx/CineFox/blob/main/docs/REPORTING.md)
+
+
+      </div>
+
+      '
+- type: input
+  id: version
+  attributes:
+    label: Version / الإصدار
+    placeholder: 9.0.0
+    description: Settings > Update / الإعدادات > التحديث
+  validations:
+    required: true
+- type: dropdown
+  id: os
+  attributes:
+    label: System / النظام
+    options:
+    - Windows
+    - Linux
+  validations:
+    required: true
+- type: dropdown
+  id: source
+  attributes:
+    label: Source / المصدر
+    options:
+    - Cinemana
+    - Cinemana X
+    - Cinemeta
+  validations:
+    required: true
+- type: input
+  id: title
+  attributes:
+    label: Movie or episode / اسم الفلم أو الحلقة
+  validations:
+    required: true
+- type: dropdown
+  id: symptom
+  attributes:
+    label: Problem / المشكلة
+    options:
+    - No subtitles
+    - Wrong timing
+    - Wrong language
+    - Broken letters or punctuation
+    - Style or colour
+    - Other
+  validations:
+    required: true
+- type: input
+  id: time
+  attributes:
+    label: Time in the video / الدقيقة
+    placeholder: 00:12:30
+- type: textarea
+  id: happened
+  attributes:
+    label: What happened / شنو صار
+  validations:
+    required: true
+- type: textarea
+  id: logs
+  attributes:
+    label: Logs / السجلات
+    description: 'Drag the log files here. Windows: %LOCALAPPDATA%\dinnx\movies (or C:\Users\Public\dinnx\movies). Linux: ~/.cache/dinnx/movies'
+- type: textarea
+  id: shot
+  attributes:
+    label: Screenshot or video / صورة أو فيديو
+- type: checkboxes
+  id: checks
+  attributes:
+    label: Before sending / قبل الإرسال
+    options:
+    - label: I searched the open issues / دورت بالمشاكل المفتوحة
+      required: true
+    - label: I removed personal details from files and pictures / مسحت معلوماتي الشخصية
+      required: true

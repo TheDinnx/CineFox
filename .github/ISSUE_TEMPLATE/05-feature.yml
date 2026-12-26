@@ -1,0 +1,62 @@
+name: Idea / اقتراح
+description: Ask for something new / اقترح ميزة جديدة
+title: '[Idea] '
+labels:
+- enhancement
+body:
+- type: markdown
+  attributes:
+    value: '## New idea
+
+
+      <div dir="rtl">
+
+
+      **اقتراح ميزة**
+
+
+      كل ما تكتب تفاصيل أكثر، نحل المشكلة أسرع. [دليل الإبلاغ وأخذ السجلات](https://github.com/TheDinnx/CineFox/blob/main/docs/REPORTING.md)
+
+
+      </div>
+
+      '
+- type: dropdown
+  id: area
+  attributes:
+    label: Area / القسم
+    options:
+    - Player
+    - Subtitles
+    - Library and search
+    - Themes
+    - Music
+    - Live channels
+    - Other
+  validations:
+    required: true
+- type: textarea
+  id: idea
+  attributes:
+    label: Your idea / فكرتك
+  validations:
+    required: true
+- type: textarea
+  id: why
+  attributes:
+    label: Why is it useful / شنو فايدتها
+  validations:
+    required: true
+- type: textarea
+  id: example
+  attributes:
+    label: Example or picture / مثال أو صورة
+- type: checkboxes
+  id: checks
+  attributes:
+    label: Before sending / قبل الإرسال
+    options:
+    - label: I searched the open issues / دورت بالمشاكل المفتوحة
+      required: true
+    - label: I removed personal details from files and pictures / مسحت معلوماتي الشخصية
+      required: true

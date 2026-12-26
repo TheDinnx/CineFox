@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+- name: How to report / شلون تبلّغ
+  url: https://github.com/TheDinnx/CineFox/blob/main/docs/REPORTING.md
+  about: Logs step by step / طريقة أخذ السجلات خطوة بخطوة
+- name: FAQ / الأسئلة الشائعة
+  url: https://github.com/TheDinnx/CineFox/blob/main/docs/FAQ.md
+  about: Check the common answers first / شوف الأجوبة الجاهزة أول
