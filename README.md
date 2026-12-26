@@ -2,10 +2,6 @@
 
 <img src="docs/media/hero.webp" width="100%" alt="hero">
 
-<a href="https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-windows.zip"><img src="docs/media/win.svg" width="46%" alt="win"></a> <a href="https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-linux.tar.gz"><img src="docs/media/linux.svg" width="46%" alt="linux"></a>
-
-**[Features](#features) · [Install](#install) · [Sources](#sources) · [Shortcuts](#shortcuts) · [FAQ](#faq) · [Changelog](docs/CHANGELOG.md)**
-
 <a id="features"></a>
 
 <picture>
@@ -17,6 +13,11 @@
   <source media="(max-width: 600px)" srcset="docs/media/features-mobile.webp">
   <img src="docs/media/features.webp" width="100%" alt="features">
 </picture>
+
+<a href="https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-windows.zip"><img src="docs/media/win.svg" width="46%" alt="win"></a> <a href="https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-linux.tar.gz"><img src="docs/media/linux.svg" width="46%" alt="linux"></a>
+
+**[Features](#features) · [Install](#install) · [Sources](#sources) · [Shortcuts](#shortcuts) · [FAQ](#faq) · [Changelog](docs/CHANGELOG.md)**
+
 
 </div>
 
