@@ -9,7 +9,7 @@
 
 <a href="https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-windows.zip"><img src="docs/media/win.svg" width="46%" alt="win"></a> <a href="https://github.com/TheDinnx/CineFox/releases/latest/download/CineFox-linux.tar.gz"><img src="docs/media/linux.svg" width="46%" alt="linux"></a>
 
-**[Install](#install) · [Sources](#sources) · [Shortcuts](#shortcuts) · [FAQ](#faq) · [Changelog](docs/CHANGELOG.md)**
+**[Install](#install) · [Sources](#sources) · [Shortcuts](#shortcuts) · [FAQ](#faq) · [Report](#report-a-problem) · [Changelog](docs/CHANGELOG.md)**
 
 
 </div>
@@ -108,6 +108,22 @@ Right click the video to open the settings panel: audio, subtitles, chapters, pl
 Open Theme Studio, or press the holiday button on the main screen.
 </details>
 
+## Report a problem
+
+<div align="center">
+<a href="https://github.com/TheDinnx/CineFox/issues/new/choose"><img src="docs/media/report.svg" width="60%" alt="report"></a>
+</div>
+
+| I have | Open |
+|:--|:--|
+| A video that does not play | [Playback problem](https://github.com/TheDinnx/CineFox/issues/new?template=01-playback.yml) |
+| Something wrong in the app | [App problem](https://github.com/TheDinnx/CineFox/issues/new?template=02-bug.yml) |
+| An install or update error | [Install or update](https://github.com/TheDinnx/CineFox/issues/new?template=03-install.yml) |
+| A subtitle problem | [Subtitles](https://github.com/TheDinnx/CineFox/issues/new?template=04-subtitles.yml) |
+| An idea | [New idea](https://github.com/TheDinnx/CineFox/issues/new?template=05-feature.yml) |
+
+[How to collect the logs / طريقة أخذ السجلات](docs/REPORTING.md)
+
 ## License
 
-See [LICENSE](LICENSE). Bugs and ideas go to [Issues](https://github.com/TheDinnx/CineFox/issues).
+See [LICENSE](LICENSE). See all reports in [Issues](https://github.com/TheDinnx/CineFox/issues).
