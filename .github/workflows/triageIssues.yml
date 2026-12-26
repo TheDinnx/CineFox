@@ -1,0 +1,64 @@
+name: Triage issues
+'on':
+  issues:
+    types:
+    - opened
+    - edited
+permissions:
+  issues: write
+  contents: read
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/github-script@v7
+      with:
+        script: |
+          const issue = context.payload.issue;
+          const target = { owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number };
+          const answers = {};
+          for (const block of (issue.body || "").replace(/\r/g, "").split(/^### /m).slice(1)) {
+            const [heading, ...rest] = block.split("\n");
+            const value = rest.join("\n").trim();
+            answers[heading.split(" / ")[0].trim()] = value === "_No response_" ? "" : value;
+          }
+          const map = {
+            "Windows": "windows", "Linux": "linux",
+            "Cinemana": "cinemana", "Cinemana X": "cinemana-x", "Cinemeta": "cinemeta",
+            "Themes": "themes", "Music": "music", "Live channels": "channels",
+            "Subtitles": "subtitles", "Update": "update", "Outside Iraq": "outside-iraq"
+          };
+          const labels = ["System", "Source", "Area", "Where does it fail", "Internet"]
+            .map((key) => map[answers[key]])
+            .filter(Boolean);
+          const wantsLogs = "Logs" in answers;
+          const hasLogs = Boolean(answers["Logs"] || answers["Error message"]);
+          if (wantsLogs && !hasLogs) labels.push("needs-logs");
+          const numbers = (text) => (String(text).match(/\d+(\.\d+)+/) || [""])[0].split(".").map(Number);
+          let latest = "";
+          if (answers["Version"]) {
+            try {
+              latest = (await github.rest.repos.getLatestRelease(context.repo)).data.tag_name;
+            } catch (error) {
+              latest = "";
+            }
+          }
+          const mine = numbers(answers["Version"] || "");
+          const newest = numbers(latest);
+          const gap = newest.map((part, index) => part - (mine[index] || 0)).find((part) => part !== 0) || 0;
+          const outdated = Boolean(latest) && mine.length > 1 && gap > 0;
+          if (outdated) labels.push("outdated");
+          if (labels.length) await github.rest.issues.addLabels({ ...target, labels });
+          if (wantsLogs && hasLogs && issue.labels.some((label) => label.name === "needs-logs")) {
+            await github.rest.issues.removeLabel({ ...target, name: "needs-logs" });
+          }
+          if (context.payload.action === "opened") {
+            const lines = ["شكراً على البلاغ، وصلنا. / Thanks, we got your report."];
+            if (wantsLogs && !hasLogs) {
+              lines.push("**نحتاج السجلات:** عدّل البلاغ وضيف ملفات `debug.log` و `mpv.log`. [الطريقة](https://github.com/TheDinnx/CineFox/blob/main/docs/REPORTING.md)\n\n**Please add the log files** by editing this issue.");
+            }
+            if (outdated) {
+              lines.push("**إصدارك قديم:** حدّث إلى `" + latest + "` وجرب من جديد.\n\n**Please update to " + latest + " and try again.**");
+            }
+            await github.rest.issues.createComment({ ...target, body: lines.join("\n\n") });
+          }
