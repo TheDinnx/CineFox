@@ -66,6 +66,13 @@ if ($firstInstall -and -not (Test-Path $desktopMarker)) {
 }
 Set-Content -Path $desktopMarker -Value '1'
 
+foreach ($folder in [Environment]::GetFolderPath('Programs'), [Environment]::GetFolderPath('Desktop')) {
+    if ($folder) {
+        Remove-Item -Path (Join-Path $folder 'iNir Movies.lnk') -Force -ErrorAction SilentlyContinue
+    }
+}
+& "$env:SystemRoot\System32\ie4uinit.exe" -show
+
 New-Item -Path $uninstallKey -Force | Out-Null
 $uninstallCommand = 'powershell.exe -NoProfile -ExecutionPolicy Bypass -File "' + (Join-Path $target 'uninstallApp.ps1') + '"'
 Set-ItemProperty -Path $uninstallKey -Name 'DisplayName' -Value 'CineFox'

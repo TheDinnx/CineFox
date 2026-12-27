@@ -36,7 +36,7 @@ mkdir -p "$build/stage/linux/CineFox" "$build/stage/windows/CineFox"
 linuxStage="$build/stage/linux/CineFox"
 install -m 755 "$linuxBin" "$linuxStage/CineFox"
 install -m 644 assets/icons/appIcon.svg "$linuxStage/CineFox.svg"
-install -m 644 packaging/linux/io.inirmovies.app.desktop "$linuxStage/io.inirmovies.app.desktop"
+install -m 644 packaging/linux/io.cinefox.app.desktop "$linuxStage/io.cinefox.app.desktop"
 install -m 755 packaging/linux/installApp.sh "$linuxStage/installApp.sh"
 install -m 755 packaging/linux/uninstallApp.sh "$linuxStage/uninstallApp.sh"
 install -m 644 LICENSE "$linuxStage/LICENSE"
@@ -63,13 +63,14 @@ done
 tar --owner=0 --group=0 -C "$build/stage/linux" -czf "$build/CineFox-linux.tar.gz" CineFox
 (cd "$build/stage/windows" && zip -qr "$build/CineFox-windows.zip" CineFox)
 (cd "$build" && sha256sum CineFox-linux.tar.gz CineFox-windows.zip > SHA256SUMS)
+bash scripts/makeLegacy.sh
 
 awk -v header="## $version" '$0 == header { found = 1; next } /^## / { found = 0 } found' docs/CHANGELOG.md > "$build/notes.md"
 if [ ! -s "$build/notes.md" ]; then
     echo "CineFox $version" > "$build/notes.md"
 fi
 
-assets=("$build/CineFox-linux.tar.gz" "$build/CineFox-windows.zip" "$build/SHA256SUMS")
+assets=("$build/CineFox-linux.tar.gz" "$build/CineFox-windows.zip" "$build/SHA256SUMS" "$build/iNirMovies-linux.tar.gz" "$build/iNirMovies-windows.zip")
 
 if gh release view "$tag" >/dev/null 2>&1; then
     gh release upload "$tag" "${assets[@]}" --clobber
