@@ -1,21 +1,19 @@
 ---
-name: Bug report
-about: Something in the app or the installers is not working
+name: Other bug / خطأ ثاني
+about: A problem that fits no other form / مشكلة ما تناسب باقي النماذج
 title: ""
 labels: bug
 ---
 
-**Platform**
+**Platform / النظام**
 Windows / Linux
 
-**Version**
-Shown in Settings > Update
+**Version / الإصدار**
+Settings > Update / الإعدادات > التحديث
 
-**Source and internet provider**
-Cinemeta, Cinemana or Cinemana X, and your provider
+**Source and internet provider / المصدر ومزود الإنترنت**
+Cinemeta, Cinemana, Cinemana X
 
-**What happened**
+**What happened / شنو صار**
 
-**What you expected**
-
-**Steps to reproduce**
+**What you expected / شنو المفروض يصير**
