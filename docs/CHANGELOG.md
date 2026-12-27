@@ -1,3 +1,13 @@
+## 9.1.2
+- Player: settings open with smooth animations, and buttons react when you point at them.
+- Player: new subtitle line search. Pick a subtitle, then jump to any line (replaces the playlist entry in settings).
+- Player: choose the button color, including the bar color or colors from the video.
+- Player: video info shows the quality and resolution first.
+- Player: the window buttons and the top lights were removed.
+- Settings: choices made inside the player now show up in the app, and the player preview matches the real bar.
+- Christmas decorations appear only from December 1 to January 7.
+- Windows: CineFox adds a desktop shortcut on first run and the player window uses the CineFox icon.
+
 ## 9.0.0
 - Player: the settings panel has a new rounded layout, follows right-to-left in Arabic and shows an icon and the current value for each option.
 - Player: the movie or series name sits lower, with the episode details in a lighter style.
